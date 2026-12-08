@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prueba datos oficiales</title>
+<style>body{font-family:system-ui,Arial;margin:20px;background:#f4f7fc}h1{color:#004fc3}
+table{border-collapse:collapse;background:#fff}td,th{border:1px solid #ccd;padding:6px 10px;font-size:14px}
+.ok{color:#1b7a2f;font-weight:bold}.mal{color:#b00;font-weight:bold}iframe{border:1px solid #ccd;background:#fff}</style></head>
+<body>
+<h1>Prueba: ¿la web puede leer los resultados oficiales?</h1>
+<p>Esta página prueba, desde el navegador del visitante, el servicio que usan los ficheros oficiales
+«Resultados de últimos sorteos en tu web». Espera unos segundos y haz una captura de toda la página.</p>
+<table><thead><tr><th>Juego</th><th>Lectura directa</th><th>Fecha</th><th>Combinación</th><th>Bote del sorteo</th></tr></thead><tbody id="t"></tbody></table>
+<h2>Recuadro oficial (EuroMillones)</h2>
+<p id="ifr-txt">Si aquí debajo se ven los números, la página oficial se puede insertar como recuadro.</p>
+<iframe id="ifr" width="420" height="420"></iframe>
+<script>
+var JUEGOS=[["EMIL","EuroMillones","euromillones"],["LAPR","La Primitiva","primitiva"],["BONO","BonoLoto","bonoloto"],
+ ["ELGR","El Gordo","gordo"],["EDMS","EuroDreams","eurodreams"],["LNAC","Lotería Nacional","lnac"],
+ ["LAQU","La Quiniela","quiniela"],["QGOL","El Quinigol","quinigol"],["LOTU","Lototurf","lototurf"],["QUPL","Quíntuple Plus","quintuple"]];
+function f8(d){var p=function(n){return(n<10?'0':'')+n};return d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())}
+var t=document.getElementById('t');
+JUEGOS.forEach(function(j){
+  var tr=document.createElement('tr');tr.innerHTML='<td>'+j[1]+'</td><td>probando…</td><td></td><td></td><td></td>';t.appendChild(tr);
+  (async function(){
+    var hoy=new Date(),err='';
+    for(var i=0;i<10;i++){
+      var d=new Date(hoy);d.setDate(hoy.getDate()-i);
+      try{
+        var r=await fetch('https://www.loteriasyapuestas.es/servicios/fechav3?game_id='+j[0]+'&fecha_sorteo='+f8(d));
+        if(!r.ok){err='HTTP '+r.status;continue}
+        var x=await r.json();
+        if(Array.isArray(x)&&x.length){var s=x[0];
+          tr.cells[1].innerHTML='<span class="ok">SÍ</span>';tr.cells[2].innerText=s.fecha_sorteo||'';
+          tr.cells[3].innerText=(s.combinacion||'')+(s.millon&&s.millon.combinacion?'  ·  Millón '+s.millon.combinacion:'');
+          tr.cells[4].innerText=s.premio_bote||'';return}
+      }catch(e){err=String(e&&e.message||e);break}
+    }
+    tr.cells[1].innerHTML='<span class="mal">NO</span>';tr.cells[2].innerText=err||'sin sorteo en 10 días';
+  })();
+});
+var d=new Date();for(var k=0;k<7;k++){var dw=d.getDay();if(dw===2||dw===5)break;d.setDate(d.getDate()-1)}
+document.getElementById('ifr').src='https://www.loteriasyapuestas.es/f/loterias/resultados/euromillones.html?game_id=EMIL&fecha_sorteo='+f8(d);
+</script>
+</body></html>

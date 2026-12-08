@@ -70,17 +70,18 @@ function pintarBotes(){
 function formatearBote(n){return n.toLocaleString('es-ES')+" €"}
 function setBote(id,n){var e=document.getElementById(id);if(!e)return;var sin=(n==null||n<=0);e.innerText=sin?'Sin bote':formatearBote(n);e.classList.toggle('sin',sin)}
 function extra(et,v){return v?'<span>'+et+'</span><b>'+v+'</b>':''}
+function fechaArchivo(r){var h=r&&r.headers&&r.headers.get('Last-Modified');if(!h)return '';var d=new Date(h);if(isNaN(d))return '';var p=function(n){return(n<10?'0':'')+n};return p(d.getDate())+'/'+p(d.getMonth()+1)+'/'+d.getFullYear()+' a las '+p(d.getHours())+':'+p(d.getMinutes())}
 async function cargarDatos(){
   try{const r=await fetch('/api/sorteos?v='+Date.now());if(r.ok){const d=await r.json();if(d&&d.resultados)return d}}catch(e){}
   const r2=await fetch('sorteos.json?v='+Date.now());
   if(!r2.ok)throw new Error('HTTP '+r2.status);
-  const d2=await r2.json();d2.meta={directo:false,guardado:true};return d2;
+  const d2=await r2.json();d2.meta={directo:false,guardado:true,actualizado:fechaArchivo(r2)};return d2;
 }
 function estadoDatos(m){
   var e=document.getElementById('estado-datos');if(!e)return;
   if(m&&m.manual){e.className='estado-datos';e.innerText='● Datos guardados · última actualización: '+(m.actualizado||'—')}
   else if(m&&m.directo){e.className='estado-datos ok';e.innerText='● En directo · Loterías y Apuestas del Estado · actualizado a las '+m.actualizado+(m.parcial?' (algún dato guardado)':'')}
-  else if(m&&m.guardado){e.className='estado-datos aviso';e.innerText='● Datos guardados. Abre la web con iniciar-web.bat para verlos en directo'}
+  else if(m&&m.guardado){e.className='estado-datos ok';e.innerText='● Datos oficiales de Loterías y Apuestas del Estado'+(m.actualizado?' · actualizado el '+m.actualizado:'')}
   else{e.className='estado-datos aviso';e.innerText='● Sin conexión a internet: se muestran los últimos datos guardados'+(m&&m.actualizado?' (de las '+m.actualizado+')':'')}
 }
 async function actualizarResultados(){
@@ -97,7 +98,7 @@ async function actualizarResultados(){
     pintarBotes();
   }catch(error){
     console.error("Error al inyectar sorteos:",error);
-    ['em-fecha','pr-fecha','bl-fecha','ln-fecha'].forEach(function(i){setTexto(i,'Datos no disponibles. Abre la web con iniciar-web.bat')});
+    ['em-fecha','pr-fecha','bl-fecha','ln-fecha'].forEach(function(i){setTexto(i,'Datos no disponibles en este momento')});
     estadoDatos({guardado:true});pintarBotes();
   }
 }

@@ -30,11 +30,12 @@ function cuerpo(s){
   h+=caja('Caballo ganador',s.caballo)+caja('Nº clave',s.clave)+caja('Sueño',s.sueno)+caja('El Millón',s.codigoMillon)+caja('Joker',s.joker);
   return h+'</div>';
 }
-function estado(m){var e=document.getElementById('estado-datos');e.innerText='● Datos oficiales de Loterías y Apuestas del Estado · última actualización: '+((m&&m.actualizado)||'—')}
+function estado(m){var e=document.getElementById('estado-datos');e.innerText='● Datos oficiales de Loterías y Apuestas del Estado'+((m&&m.actualizado)?' · actualizado el '+m.actualizado:'')}
+function fechaArchivo(r){var h=r&&r.headers&&r.headers.get('Last-Modified');if(!h)return '';var d=new Date(h);if(isNaN(d))return '';var p=function(n){return(n<10?'0':'')+n};return p(d.getDate())+'/'+p(d.getMonth()+1)+'/'+d.getFullYear()+' a las '+p(d.getHours())+':'+p(d.getMinutes())}
 async function cargar(){
   var d;
   try{var r=await fetch('/api/sorteos?v='+Date.now());if(r.ok){d=await r.json()}}catch(e){}
-  if(!d||!d.resultados){try{var r2=await fetch('sorteos.json?v='+Date.now());d=await r2.json();d.meta={}}catch(e){document.getElementById('rp-lista').innerHTML='<p>Datos no disponibles en este momento. Vuelve a intentarlo más tarde.</p>';return}}
+  if(!d||!d.resultados){try{var r2=await fetch('sorteos.json?v='+Date.now());d=await r2.json();d.meta={actualizado:fechaArchivo(r2)}}catch(e){document.getElementById('rp-lista').innerHTML='<p>Datos no disponibles en este momento. Vuelve a intentarlo más tarde.</p>';return}}
   estado(d.meta);
   var por={};d.resultados.forEach(function(s){por[s.juegoId]=s});
   document.getElementById('rp-lista').innerHTML=JUEGOS.filter(function(j){return por[j[0]]}).map(function(j){
