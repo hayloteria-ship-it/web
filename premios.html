@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tablón de premios · Loteries St. Pere i St. Pau</title>
+<link rel="stylesheet" href="css/estilos.css?v=20261204b"><script src="js/edad.js"></script></head><body>
+<header class="site-header"><div class="header-container">
+<a class="logo" href="index.html">LOTERIES <span>ST. PERE I ST. PAU</span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="nav">Menú</button>
+<nav class="site-nav" id="nav" aria-label="Principal"><a href="index.html#botes">Botes de la Semana</a><a href="index.html#resultados">Resultados</a><a href="premios.html">Tablón de premios</a><a href="penas.html">Peñas</a><a href="nacional.html">Lotería Nacional</a><a href="empresas.html">Lotería Empresas</a><a href="index.html#contacto">Contacto</a></nav></div></header>
+<main>
+<section class="section-title-box"><h2>🏆 Tablón de premios</h2><div class="line-yellow"></div>
+<p class="section-p">Premios repartidos en nuestra administración. ¡El próximo puede ser el tuyo!</p></section>
+<section class="tablon-premios" id="tablon"></section>
+</main>
+<footer class="site-footer"><div id="aviso-pie"></div>
+<div class="pie-fila"><p class="pie-legal">Los logotipos de juegos y loterías utilizados en esta web son propiedad de la Sociedad Estatal de Loterías y Apuestas del Estado (SELAE). Esta web solo hace uso de ellos a modo meramente identificativo para facilitar la elección y selección del apostante.</p>
+<div class="pie-logos"><a href="https://www.juegoseguro.es" target="_blank" rel="noopener" title="Solo mayores de 18 años · Juego seguro"><img src="img/logo-18.png" alt="Solo para mayores de 18 años"></a><a href="https://www.loteriasyapuestas.es" target="_blank" rel="noopener" title="Loterías y Apuestas del Estado"><img src="img/logo-selae-mano.png" alt="Loterías y Apuestas del Estado"></a><a href="https://www.ordenacionjuego.es" target="_blank" rel="noopener" title="Dirección General de Ordenación del Juego"><img class="ancho" src="img/logo-juego-autorizado.png" alt="Juego autorizado"></a><a href="https://www.juegoseguro.es" target="_blank" rel="noopener" title="Juego seguro"><img class="ancho" src="img/logo-juego-seguro.png" alt="Juego seguro"></a></div></div>
+<p>© 2026 Loteries Sant Pere i Sant Pau - Administración Oficial Autorizada Nº 17 de Tarragona · <a href="privacidad.html">Política de privacidad</a></p></footer>
+<a class="wa-float" title="Contactar por WhatsApp" aria-label="Contactar por WhatsApp" href="#"></a>
+<script src="js/comun.js"></script><script src="js/aviso-juego.js?v=20261204b"></script><script src="js/premios-datos.js"></script>
+<script>
+(function(){
+  function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  var lista=((typeof tablonPremios!=='undefined'&&tablonPremios)||[]).slice().sort(function(a,b){return String(b.fechaISO||'').localeCompare(String(a.fechaISO||''))}), cont=document.getElementById('tablon');
+  if(!lista.length){cont.innerHTML='<div class="premio-vacio"><p>Muy pronto publicaremos aquí los premios repartidos en nuestra administración.</p></div>';return}
+  cont.innerHTML=lista.map(function(p,i){
+    return '<article class="premio-card">'+(p.imagen?'<button class="premio-img" data-i="'+i+'" aria-label="Ampliar el cartel"><img src="'+esc(p.imagen)+'" alt="'+esc((p.sorteo||'Premio')+' '+(p.premio||'')+' '+(p.fecha||''))+'" loading="lazy"></button>':'')
+     +'<div class="premio-info"><span class="premio-sorteo">'+esc(p.sorteo)+'</span>'
+     +(p.premio?'<strong class="premio-importe">'+esc(p.premio)+'</strong>':'')
+     +(p.detalle?'<span class="premio-detalle">'+esc(p.detalle)+'</span>':'')
+     +(p.fecha?'<span class="premio-fecha">'+esc(p.fecha)+'</span>':'')+'</div></article>'}).join('');
+  var lb=document.createElement('div');lb.className='premio-lb';lb.hidden=true;lb.innerHTML='<img alt="">';document.body.appendChild(lb);
+  lb.addEventListener('click',function(){lb.hidden=true});document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.hidden=true});
+  cont.addEventListener('click',function(e){var b=e.target.closest('.premio-img');if(!b)return;var im=lb.querySelector('img');im.src=lista[b.dataset.i].imagen;lb.hidden=false});
+})();
+</script></body></html>

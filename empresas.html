@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lotería para Empresas · Loteries St. Pere i St. Pau</title>
+<link rel="stylesheet" href="css/estilos.css?v=20261204b"><script src="js/edad.js"></script></head><body>
+<header class="site-header"><div class="header-container">
+<a class="logo" href="index.html">LOTERIES <span>ST. PERE I ST. PAU</span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="nav">Menú</button>
+<nav class="site-nav" id="nav" aria-label="Principal"><a href="index.html#botes">Botes de la Semana</a><a href="index.html#resultados">Resultados</a><a href="premios.html">Tablón de premios</a><a href="penas.html">Peñas</a><a href="nacional.html">Lotería Nacional</a><a href="empresas.html" aria-current="page">Lotería Empresas</a><a href="index.html#contacto">Contacto</a></nav></div></header>
+<main>
+<section class="hero-e"><h1>Lotería de Navidad para Empresas</h1><p>Gestión de décimos exclusiva y 100% gratuita para tu organización</p><div class="line-yellow"></div></section>
+<div class="form-wrap" id="alta"><div class="panel"><h2>Solicitud de Alta de Empresa</h2>
+<form onsubmit="validarFormulario(event)" style="margin-top:26px">
+<div class="two"><div class="field"><label for="n-empresa">EMPRESA *</label><input type="text" id="n-empresa" placeholder="Nombre de empresa"></div><div class="field"><label for="c-empresa">CIF / NIF *</label><input type="text" id="c-empresa" placeholder="CIF corporativo"></div></div>
+<div class="two"><div class="field"><label for="p-contacto">CONTACTO *</label><input type="text" id="p-contacto" placeholder="Nombre y apellidos"></div><div class="field"><label>CARGO</label><input type="text" placeholder="Ej. Responsable de RRHH"></div></div>
+<div class="two"><div class="field"><label for="e-empresa">EMAIL CORPORATIVO *</label><input type="email" id="e-empresa" placeholder="nombre@empresa.com"></div><div class="field"><label for="t-empresa">TELÉFONO *</label><input type="tel" id="t-empresa" placeholder="Número de contacto"></div></div>
+<div class="field"><label>PARTICIPANTES ESTIMADOS</label><select><option>Menos de 20 empleados</option><option>Entre 21 y 50 empleados</option><option>Más de 50 empleados</option></select></div>
+<div class="field"><label>PREFERENCIAS</label><textarea rows="3" placeholder="Terminaciones deseadas..."></textarea></div>
+<button type="submit" class="btn btn-gold btn-block">Enviar registro por WhatsApp</button></form></div>
+<div class="perks"><div class="mini"><h4>Sin coste</h4><p>Gestionamos el número de tu empresa sin costes adicionales.</p></div><div class="mini"><h4>Administración oficial</h4><p>Administración de Lotería desde el año 2000.</p></div><div class="mini"><h4>Trato directo</h4><p>Te contactamos para acordar terminaciones y entrega.</p></div></div></div></main>
+<footer class="site-footer"><div id="aviso-pie"></div>
+<div class="pie-fila"><p class="pie-legal">Los logotipos de juegos y loterías utilizados en esta web son propiedad de la Sociedad Estatal de Loterías y Apuestas del Estado (SELAE). Esta web solo hace uso de ellos a modo meramente identificativo para facilitar la elección y selección del apostante.</p>
+<div class="pie-logos"><a href="https://www.juegoseguro.es" target="_blank" rel="noopener" title="Solo mayores de 18 años · Juego seguro"><img src="img/logo-18.png" alt="Solo para mayores de 18 años"></a><a href="https://www.loteriasyapuestas.es" target="_blank" rel="noopener" title="Loterías y Apuestas del Estado"><img src="img/logo-selae-mano.png" alt="Loterías y Apuestas del Estado"></a><a href="https://www.ordenacionjuego.es" target="_blank" rel="noopener" title="Dirección General de Ordenación del Juego"><img class="ancho" src="img/logo-juego-autorizado.png" alt="Juego autorizado"></a><a href="https://www.juegoseguro.es" target="_blank" rel="noopener" title="Juego seguro"><img class="ancho" src="img/logo-juego-seguro.png" alt="Juego seguro"></a></div></div>
+<p>© 2026 Loteries Sant Pere i Sant Pau - Administración Oficial Autorizada Nº 17 de Tarragona · <a href="privacidad.html">Política de privacidad</a></p></footer>
+<a class="wa-float" title="Contactar por WhatsApp" aria-label="Contactar por WhatsApp" href="#"></a>
+<script src="js/comun.js"></script><script src="js/aviso-juego.js?v=20261204b"></script><script>
+function validarFormulario(event){
+  event.preventDefault();
+  var empresa=document.getElementById('n-empresa').value.trim(),cif=document.getElementById('c-empresa').value.trim(),contacto=document.getElementById('p-contacto').value.trim(),
+      cargo=event.target.querySelector('input[placeholder="Ej. Responsable de RRHH"]').value.trim(),email=document.getElementById('e-empresa').value.trim(),telefono=document.getElementById('t-empresa').value.trim(),
+      empleados=event.target.querySelector('select').value,preferencias=event.target.querySelector('textarea').value.trim();
+  if(!empresa||!cif||!contacto||!email||!telefono){alert("Por favor, rellena todos los campos obligatorios (*).");return}
+  var msg="*Solicitud de Alta - Lotería de Empresas*\n\n• *Empresa:* "+empresa+"\n• *CIF/NIF:* "+cif+"\n• *Contacto:* "+contacto+"\n";
+  if(cargo)msg+="• *Cargo:* "+cargo+"\n";
+  msg+="• *Email:* "+email+"\n• *Teléfono:* "+telefono+"\n• *Tamaño plantilla:* "+empleados+"\n";
+  if(preferencias)msg+="• *Preferencias:* "+preferencias+"\n";
+  abrirWhatsApp(msg);event.target.reset();
+}
+</script>
+</body></html>

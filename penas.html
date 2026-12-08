@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peñas · Loteries St. Pere i St. Pau</title>
+<link rel="stylesheet" href="css/estilos.css?v=20261204b"><script src="js/edad.js"></script></head><body>
+<header class="site-header"><div class="header-container">
+<a class="logo" href="index.html">LOTERIES <span>ST. PERE I ST. PAU</span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="nav">Menú</button>
+<nav class="site-nav" id="nav" aria-label="Principal"><a href="index.html#botes">Botes de la Semana</a><a href="index.html#resultados">Resultados</a><a href="premios.html">Tablón de premios</a><a href="penas.html" aria-current="page">Peñas</a><a href="nacional.html">Lotería Nacional</a><a href="empresas.html">Lotería Empresas</a><a href="index.html#contacto">Contacto</a></nav></div></header>
+<main>
+<div class="penas">
+<div><h3>Selecciona una peña</h3>
+<button id="btn-euromillones" onclick="cambiarPeña('euromillones')" class="pena-card active"><span>A por los Euromillones</span><span class="status-badge">Abierta</span></button>
+<button id="btn-golazo" onclick="cambiarPeña('golazo')" class="pena-card"><span>Peña El Golazo</span><span class="status-badge">Abierta</span></button></div>
+<div class="detail"><div class="tabs">
+<button id="tab-info" onclick="cambiarSubVista('info')" class="tab active">Información / Reserva</button>
+<button id="tab-venta" onclick="cambiarSubVista('venta')" class="tab">A la venta</button>
+<button id="tab-jugada" onclick="cambiarSubVista('jugada')" class="tab">Información combinación</button>
+<button id="tab-historial" onclick="cambiarSubVista('historial')" class="tab">Combinaciones selladas y premios</button></div>
+<div id="contenedor-detalle-peña" class="detail-body"></div></div></div></main>
+<footer class="site-footer"><div id="aviso-pie"></div>
+<div class="pie-fila"><p class="pie-legal">Los logotipos de juegos y loterías utilizados en esta web son propiedad de la Sociedad Estatal de Loterías y Apuestas del Estado (SELAE). Esta web solo hace uso de ellos a modo meramente identificativo para facilitar la elección y selección del apostante.</p>
+<div class="pie-logos"><a href="https://www.juegoseguro.es" target="_blank" rel="noopener" title="Solo mayores de 18 años · Juego seguro"><img src="img/logo-18.png" alt="Solo para mayores de 18 años"></a><a href="https://www.loteriasyapuestas.es" target="_blank" rel="noopener" title="Loterías y Apuestas del Estado"><img src="img/logo-selae-mano.png" alt="Loterías y Apuestas del Estado"></a><a href="https://www.ordenacionjuego.es" target="_blank" rel="noopener" title="Dirección General de Ordenación del Juego"><img class="ancho" src="img/logo-juego-autorizado.png" alt="Juego autorizado"></a><a href="https://www.juegoseguro.es" target="_blank" rel="noopener" title="Juego seguro"><img class="ancho" src="img/logo-juego-seguro.png" alt="Juego seguro"></a></div></div>
+<p>© 2026 Loteries Sant Pere i Sant Pau - Administración Oficial Autorizada Nº 17 de Tarragona · <a href="privacidad.html">Política de privacidad</a></p></footer>
+<a class="wa-float" title="Contactar por WhatsApp" aria-label="Contactar por WhatsApp" href="#"></a>
+<script src="js/comun.js"></script><script src="js/aviso-juego.js?v=20261204b"></script><script>document.write('<scr'+'ipt src="js/penas-datos.js?v='+Date.now()+'"></scr'+'ipt>');</script><script>
+let peñaActual='euromillones',subVistaActual='info';
+const tokenInmune=new Date().getTime();
+function mod(t,a,b){return '<div class="txt"><h3>Modalidades de Participación</h3><p>Opciones de juego:</p><ul><li><strong>Ciclo completo:</strong> '+a+'</li><li><strong>Participaciones sueltas:</strong> '+b+'</li></ul></div>'}
+function proc(t){return '<div class="txt"><h3>Proceso de Reserva y Validación</h3><p>'+t+'</p></div>'}
+function minis(a){return '<div class="grid">'+a.map(function(m){return '<div class="mini"><h4>'+m[0]+'</h4><p>'+m[1]+'</p></div>'}).join('')+'</div>'}
+function img(src,alt){return '<div class="shot"><img src="'+src+'?v='+tokenInmune+'" alt="'+alt+'"></div>'}
+const LOGOS={euromillones:'logo-euromillones.png',golazo:'logo-quiniela.png'};
+function esc(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function ventaHTML(id){
+  const p=PENAS_DATOS[id].venta;
+  return '<div class="venta"><img src="'+LOGOS[id]+'" alt=""><div><span class="lbl">A LA VENTA PARA</span><div class="venta-fechas">'+esc(p.fechas)+'</div>'+(p.nota?'<p class="venta-nota">'+esc(p.nota)+'</p>':'')+'</div></div>';
+}
+function lineas(a){return a&&a.length?'<ul class="combis">'+a.map(function(l){return '<li>'+esc(l)+'</li>'}).join('')+'</ul>':''}
+function esSin(t){return /^\s*sin\s+premio/i.test(String(t==null?'':t))}
+function clsP(t){return esSin(t)?'no':'ok'}
+function eur(t){t=String(t==null?'':t);return /^\s*\d[\d.,]*\s*$/.test(t)?t.trim()+' €':t}
+function f2(f){return String(f||'').replace(/\b(\d)\b(?= de )/,'0$1')}
+function etiqueta(x,id){return id==='euromillones'?String(x.fecha||'').split(' ')[0]:'Premios'}
+function btnPdf(u){return '<p class="dl-txt"><a class="btn btn-navy" href="'+esc(u)+'" download>Descargar cartel (PDF)</a></p>'}
+function premiosHTML(s,id){
+  return '<ul class="sorteos">'+s.sorteos.map(function(x){
+    var pp=id==='euromillones'&&s.premio_total;
+    var imp=pp?x.por_participacion:x.premios;
+    return '<li><div class="sorteo-cab"><strong>'+esc(etiqueta(x,id))+(pp?' · por participación':'')+':</strong>'+(imp?'<span class="premio '+clsP(imp)+'">'+esc(eur(imp))+'</span>':'<span class="premio">Pendiente de sorteo</span>')+'</div>'
+     +(x.premio_millon&&(x.premios||!esSin(x.premio_millon))?'<div class="det"><strong>El Millón:</strong> <span class="premio '+clsP(x.premio_millon)+'">'+esc(eur(x.premio_millon))+'</span></div>':'')+'</li>'}).join('')+'</ul>';
+}
+function semanaHTML(s,id){
+  var h='<div class="sellado">';
+  if(s.imagen){var im=img(s.imagen,'Cartel: '+esc(s.titulo));h+=s.pdf?'<a class="cartel-dl" href="'+esc(s.pdf)+'" download title="Pulsa para descargar el cartel (PDF)">'+im+'</a>'+btnPdf(s.pdf):im}
+  else if(s.pdf)h+=btnPdf(s.pdf);
+  if(s.participaciones)h+=id==='golazo'?'<p class="vendidas"><strong>'+esc(s.participaciones)+' Participaciones</strong>'+(s.precio_total?' · <strong>'+esc(eur(s.precio_total))+'</strong>':'')+'</p>':'<p class="vendidas">Vendidas <strong>'+esc(s.participaciones)+' participaciones</strong>'+(s.precio_total?' · <strong>'+esc(eur(s.precio_total))+'</strong> por sorteo':'')+'.</p>';
+  else if(s.precio_total)h+='<p class="vendidas">Total jugado: <strong>'+esc(eur(s.precio_total))+'</strong></p>';
+  var c=s.combinaciones_web&&s.combinaciones_web.length?s.combinaciones_web:s.combinaciones;
+  if(c&&c.length&&id!=='golazo')h+='<div class="combi-box"><span class="lbl">COMBINACIONES SELLADAS</span>'+lineas(c)+'</div>';
+  if(id!=='golazo')h+=premiosHTML(s,id);
+  else{var pd=s.sorteos&&s.sorteos[0]&&s.sorteos[0].premios_detalle;if(pd&&pd.length)h+='<div class="combi-box"><span class="lbl">PREMIOS OBTENIDOS</span>'+lineas(pd)+'</div>'}
+  if(s.total_por_participacion)h+='<p class="total-part">Total corresponde por participación: <strong>'+esc(eur(s.total_por_participacion))+'</strong></p>';
+  s.sorteos.forEach(function(x){if(x.codigos_millon&&x.codigos_millon.length)h+='<div class="det codigos"><span class="lbl">CÓDIGOS EL MILLÓN DEL '+esc(f2(x.fecha).toUpperCase())+'</span><p>'+esc(x.codigos_millon.join(', '))+'</p></div>'});
+  return h+'</div>';
+}
+function selladasHTML(id){
+  const d=PENAS_DATOS[id],v=d.vigente;
+  let h='<div><div class="txt"><h3>Combinación sellada de esta semana</h3><p><strong>'+esc(v.titulo)+'</strong></p></div>'+((v.combinaciones&&v.combinaciones.length)||v.imagen?semanaHTML(v,id):'<p>La combinación sellada de esta semana se publicará próximamente.</p>')+'<div class="txt" style="margin-top:36px"><h3>Combinaciones anteriores</h3></div>';
+  h+=d.anteriores.length?d.anteriores.map(function(a){return '<details class="ant"><summary>'+esc(a.titulo)+'</summary>'+semanaHTML(a,id)+'</details>'}).join(''):'<p>Todavía no hay combinaciones anteriores.</p>';
+  return h+'</div>';
+}
+const datosPeñas={
+ euromillones:{id:"euromillones",tag:"Peña A por los Euromillones",
+  htmlInfo:mod('', 'Juega durante 5 semanas seguidas (25 €).','1 participación para un sorteo (5 €).')+proc('Una vez nos indiques tu preferencia vía email o WhatsApp te asignaremos una pre-reserva y te indicaremos la forma de pago.'),
+  get htmlVenta(){return ventaHTML('euromillones')},
+  get htmlHistorial(){return selladasHTML('euromillones')},
+  get htmlJugada(){return '<div class="note"><h3>Combinación semanal y funcionamiento</h3><p>Cada semana, la peña pone a la venta para viernes y martes, aproximadamente 100 participaciones de nuestra combinación oficial. ¡Multiplica tus opciones jugando en equipo!</p></div>'+minis([['Participación de 5 €','Corresponde a 2,50 € destinados para cada uno de los dos sorteos semanales. Participas de forma 100% proporcional.'],['Flexibilidad de ciclos','Puedes adquirir participaciones semanales sueltas en ventanilla o mensualmente.'],['Gestión de la peña','De los premios obtenidos se descontará un 5 % para sufragar costes de personal, administración y soporte informático.']])}},
+ golazo:{id:"golazo",tag:"Peña El Golazo",
+  htmlInfo:mod('', 'Cobertura de 5 jornadas de liga consecutivas (30 €).','1 participación para un sorteo (6 €).')+proc('Reserva por email o WhatsApp y te asignaremos una pre-reserva e indicaremos la forma de pago.'),
+  get htmlVenta(){return ventaHTML('golazo')},
+  get htmlHistorial(){return selladasHTML('golazo')},
+  get htmlJugada(){return '<div class="note"><h3>Peña El Golazo</h3><p>¡Inscripción abierta para ciclos de 5 Jornadas! A partir de la jornada 05 hasta final de temporada, sellaremos una combinación exclusiva para el fin de semana.</p></div>'+minis([['Participación de 6 €','Se sellará siempre que los partidos sean de 1ª y 2ª división. Participa de forma semanal en ventanilla o asegura tu ciclo completo.'],['Calendario de combinaciones','La combinación base estará disponible el jueves (según recaudación) y el sábado se colgará la definitiva en la web.'],['Gastos de gestión','De los premios obtenidos se descontará un 10% para sufragar costes de personal, administración y soporte informático.']])}}
+};
+function renderizarContenido(){
+  const p=datosPeñas[peñaActual],box=document.getElementById('contenedor-detalle-peña');
+  if(subVistaActual==='info'){
+    box.className='detail-body';
+    box.innerHTML='<div>'+p.htmlInfo+'</div><div class="side"><span class="lbl">OPCIÓN 1 · CICLO COMPLETO</span><button class="btn btn-gold btn-block" onclick="enviarReservaPeña(\''+p.tag+'\',\'Ciclo Completo\')">Reservar ciclo</button><hr><span class="lbl">OPCIÓN 2 · SORTEO ÚNICO</span><button class="btn btn-navy btn-block" onclick="enviarReservaPeña(\''+p.tag+'\',\'Sorteo Único\')">Reservar 1 sorteo</button></div>';
+  }else{
+    box.className='detail-body single';
+    box.innerHTML=subVistaActual==='venta'?p.htmlVenta:subVistaActual==='jugada'?p.htmlJugada:p.htmlHistorial;
+  }
+}
+function enviarReservaPeña(nombrePena,modalidad){
+  abrirWhatsApp("*Nueva Reserva de Peña - Loteries St. Pere i St. Pau*\n\n• *"+nombrePena+"*\n• *Modalidad:* "+modalidad+"\n\nHola. Me gustaría solicitar la pre-reserva de esta participación. Por favor, indicadme los pasos a seguir.");
+}
+function cambiarPeña(id){
+  peñaActual=id;subVistaActual='info';actualizarBotones();
+  document.getElementById('btn-euromillones').className=id==='euromillones'?'pena-card active':'pena-card';
+  document.getElementById('btn-golazo').className=id==='golazo'?'pena-card active':'pena-card';
+  renderizarContenido();
+}
+function cambiarSubVista(v){subVistaActual=v;actualizarBotones();renderizarContenido()}
+function actualizarBotones(){['info','venta','jugada','historial'].forEach(function(v){document.getElementById('tab-'+v).className=subVistaActual===v?'tab active':'tab'})}
+window.onload=function(){cambiarPeña('euromillones')};
+</script>
+</body></html>

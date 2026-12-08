@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inicio · Loteries St. Pere i St. Pau</title>
+<link rel="stylesheet" href="css/estilos.css?v=20261204b"><script src="js/edad.js"></script></head><body>
+<header class="site-header"><div class="header-container">
+<a class="logo" href="index.html">LOTERIES <span>ST. PERE I ST. PAU</span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="nav">Menú</button>
+<nav class="site-nav" id="nav" aria-label="Principal"><a href="index.html#botes">Botes de la Semana</a><a href="index.html#resultados">Resultados</a><a href="premios.html">Tablón de premios</a><a href="penas.html">Peñas</a><a href="nacional.html">Lotería Nacional</a><a href="empresas.html">Lotería Empresas</a><a href="index.html#contacto">Contacto</a></nav></div></header>
+<main>
+<section class="hero">
+<div class="badge">🏛️ Administración Oficial Nº 17 de Tarragona</div>
+<div class="hero-title-box"><h1>Tu Suerte en <span>Tarragona</span></h1><div class="ball-logo"><img src="vaca.png?v=2" alt="Mascota" style="width:128%;max-width:none;height:auto;object-fit:contain;flex-shrink:0"></div></div>
+<p class="hero-p">Gestiona tus apuestas con la máxima confianza oficial.</p></section>
+
+<section id="botes"><div class="section-title-box"><h2>Botes de la Semana</h2><p id="estado-datos" class="estado-datos">Conectando…</p><div class="line-yellow"></div></div>
+<div class="botes-strip">
+<div class="bs-item" style="--c:#1b2468"><img class="bs-ico" src="img/ico-EMIL.png" alt=""><div class="bs-name">EURO<br>MILLONES</div><div class="bs-valor" data-j="EMIL"></div></div>
+<div class="bs-item" style="--c:#3f8a4a"><img class="bs-ico" src="img/ico-PRIM.png" alt=""><div class="bs-name">LA PRIMITIVA</div><div class="bs-valor" data-j="PRIM"></div></div>
+<div class="bs-item" style="--c:#7a8a2e"><img class="bs-ico" src="img/ico-BONO.png" alt=""><div class="bs-name">BONOLOTO</div><div class="bs-valor" data-j="BONO"></div></div>
+<div class="bs-item" style="--c:#d6384a"><img class="bs-ico" src="img/ico-ELGR.png" alt=""><div class="bs-name">EL GORDO<small>DE LA PRIMITIVA</small></div><div class="bs-valor" data-j="ELGR"></div></div>
+<div class="bs-item" style="--c:#7b3f98"><img class="bs-ico" src="img/ico-EDREAMS.png" alt=""><div class="bs-name">EURODREAMS</div><div class="bs-valor" data-j="EDREAMS"><b>20.000<i>€</i></b><small>al mes durante 30 años</small></div></div>
+<div class="bs-item" style="--c:#0b7bc4"><img class="bs-ico" src="img/ico-LNAL.png" alt=""><div class="bs-name">LOTERÍA NACIONAL</div><div class="bs-valor" data-j="LNAL"></div></div>
+<div class="bs-item" style="--c:#d3202d"><img class="bs-ico" src="img/ico-QUINIELA.png" alt=""><div class="bs-name">LA QUINIELA</div><div class="bs-valor" data-j="QUINIELA"></div></div>
+<div class="bs-item" style="--c:#dc6b25"><img class="bs-ico" src="img/ico-LOTO.png" alt=""><div class="bs-name">LOTOTURF</div><div class="bs-valor" data-j="LOTO"></div></div>
+<div class="bs-item" style="--c:#6bb9cf"><img class="bs-ico" src="img/ico-QUINIGOL.png" alt=""><div class="bs-name">EL QUINIGOL</div><div class="bs-valor" data-j="QUINIGOL"></div></div>
+<div class="bs-item" style="--c:#e3b13b"><img class="bs-ico" src="img/ico-QPLUS.png" alt=""><div class="bs-name">QUÍNTUPLE<br>PLUS</div><div class="bs-valor" data-j="QPLUS"></div></div>
+</div></section>
+
+<section id="resultados" style="padding-top:20px"><div class="section-title-box"><h2>Resultados de la Semana</h2><p class="section-p">Combinaciones ganadoras de los escrutinios más recientes</p><div class="line-yellow"></div></div>
+<div class="bocadillo-caja"><a href="resultados.html" target="resultados" class="bocadillo" id="btn-ultimos" title="Abre una ventana con el último resultado de cada sorteo"><span class="bocadillo-ico">💬</span><span class="bocadillo-txt"><b>Últimos resultados de cada sorteo</b><small>Pulsa para abrir la ventana con todos los juegos</small></span></a></div>
+<div class="results-grid">
+<div class="result-card"><div><div class="result-card-header">💶 EuroMillones</div><div id="em-fecha" class="result-date">Cargando sorteo...</div><div id="em-bolas" class="balls-container"></div><div id="em-estrellas" class="star-container"></div><div id="em-extra" class="extra-res"></div></div><div><p class="bote-label">Bote Próximo Sorteo</p><p id="em-bote" class="bote-price">0 €</p></div></div>
+<div class="result-card"><div><div class="result-card-header">🌿 La Primitiva</div><div id="pr-fecha" class="result-date">Cargando sorteo...</div><div id="pr-bolas" class="balls-container"></div><div id="pr-adicionales" class="balls-container"></div><div id="pr-extra" class="extra-res"></div></div><div><p class="bote-label">Bote Próximo Sorteo</p><p id="pr-bote" class="bote-price">0 €</p></div></div>
+<div class="result-card"><div><div class="result-card-header">🎱 BonoLoto</div><div id="bl-fecha" class="result-date">Cargando sorteo...</div><div id="bl-bolas" class="balls-container"></div><div id="bl-adicionales" class="balls-container"></div></div><div><p class="bote-label">Premio 1ª Cat.</p><p id="bl-bote" class="bote-price">0 €</p></div></div>
+<div class="result-card"><div><div class="result-card-header">🎫 Lotería Nacional</div><div id="ln-fecha" class="result-date">Cargando sorteo...</div><div class="ticket-box"><div id="ln-numero" class="ticket-number">00000</div><div id="ln-reintegro" class="loto-ball special-ball-yellow" style="display:none"></div></div></div><div><p class="bote-label">Sorteo Especial</p><a href="nacional.html" target="_blank" class="consult-link">Comprar Décimos →</a></div></div>
+</div><p class="aviso-legal"><b>Aviso Legal:</b> Esta página web no se hace responsable de los posibles errores u omisiones en la transcripción de los resultados de los sorteos. Las únicas listas oficiales con validez legal son las publicadas por los organismos reguladores correspondientes.</p></section>
+
+<section class="banner-empresas"><h2>Lotería de Navidad para Empresas</h2><p>Gestionamos el número de tu empresa sin costes adicionales</p><a href="empresas.html" class="btn-yellow">Solicitar Alta de Empresa Gratis</a></section>
+
+<section id="contacto" class="seccion-contacto"><h2 class="titulo-contacto">Encuéntranos</h2><p class="sub-contacto">Estamos aquí para atenderte</p><div class="linea-amarilla"></div>
+<div class="grid-contacto">
+<div class="tarjeta-contacto"><div><div class="iconos-caja"><span class="icono-grande">📍</span></div><div class="label-contacto">Dirección</div><p class="texto-principal" style="display:block">Camí del Pont del Diable, 12<br>Edificio San Francisco, Local 1</p></div><p class="texto-secundario-dir">San Pedro y San Pablo · 43007 TARRAGONA</p><a class="btn-maps" href="https://www.google.com/maps/dir/?api=1&destination=Cam%C3%AD%20del%20Pont%20del%20Diable%2C%2012%2C%2043007%20Tarragona" target="_blank" rel="noopener">📍 ¿Cómo llegar?</a></div>
+<div class="tarjeta-contacto"><div><div class="iconos-caja"><span class="icono-grande">📞</span><svg class="icono-ws" viewBox="0 0 24 24" id="ws-ico"></svg></div><div class="label-contacto">Teléfono / WhatsApp</div><a data-wa href="#" class="texto-principal">977 20 17 75</a></div><p class="texto-secundario">Llámanos o escríbenos sin compromiso</p></div>
+<div class="tarjeta-contacto"><div><div class="iconos-caja"><span class="icono-grande">🕒</span></div><div class="label-contacto">Horario</div><p class="horario-linea">Lun-Vie: 9:00–13:30</p><p class="horario-linea">Tardes: 17:00–20:30</p><p class="horario-linea">Sábados: 9:00–13:00</p></div></div>
+<div class="tarjeta-contacto"><div><div class="iconos-caja"><span class="icono-grande">✉️</span></div><div class="label-contacto">Email</div><a href="mailto:hayloteria@gmail.com" class="texto-principal">hayloteria@gmail.com</a></div><p class="texto-secundario">Respondemos en 24h</p></div>
+</div></section></main>
+<footer class="site-footer"><div id="aviso-pie"></div>
+<div class="pie-fila"><p class="pie-legal">Los logotipos de juegos y loterías utilizados en esta web son propiedad de la Sociedad Estatal de Loterías y Apuestas del Estado (SELAE). Esta web solo hace uso de ellos a modo meramente identificativo para facilitar la elección y selección del apostante.</p>
+<div class="pie-logos"><a href="https://www.juegoseguro.es" target="_blank" rel="noopener" title="Solo mayores de 18 años · Juego seguro"><img src="img/logo-18.png" alt="Solo para mayores de 18 años"></a><a href="https://www.loteriasyapuestas.es" target="_blank" rel="noopener" title="Loterías y Apuestas del Estado"><img src="img/logo-selae-mano.png" alt="Loterías y Apuestas del Estado"></a><a href="https://www.ordenacionjuego.es" target="_blank" rel="noopener" title="Dirección General de Ordenación del Juego"><img class="ancho" src="img/logo-juego-autorizado.png" alt="Juego autorizado"></a><a href="https://www.juegoseguro.es" target="_blank" rel="noopener" title="Juego seguro"><img class="ancho" src="img/logo-juego-seguro.png" alt="Juego seguro"></a></div></div>
+<p>© 2026 Loteries Sant Pere i Sant Pau - Administración Oficial Autorizada Nº 17 de Tarragona · <a href="privacidad.html">Política de privacidad</a></p></footer>
+<a class="wa-float" title="Contactar por WhatsApp" aria-label="Contactar por WhatsApp" href="#"></a>
+<script src="js/comun.js"></script><script src="js/aviso-juego.js?v=20261204b"></script><script>
+function mapBolas(a){return a.map(function(n){return '<div class="loto-ball">'+n+'</div>'}).join('')}
+function mapEstrellas(a){return a.map(function(e){return '<div class="loto-star">★<span>'+e+'</span></div>'}).join('')}
+function setTexto(id,t){var e=document.getElementById(id);if(e)e.innerText=t}
+function setHTML(id,h){var e=document.getElementById(id);if(e)e.innerHTML=h}
+function adicionales(s){return (s.complementario!=null?'<div class="loto-ball special-ball-red">'+s.complementario+'</div>':'')+(s.reintegro!=null?'<div class="loto-ball special-ball-yellow">'+s.reintegro+'</div>':'')}
+function boteHTML(n){if(n>=1000000){var m=Math.round(n/10000)/100;return '<b>'+String(m).replace('.',',')+'</b><small>'+(m===1?'millón':'millones')+'</small>'}return '<b>'+n.toLocaleString('es-ES')+'<i>€</i></b>'}
+function pintarBotes(){
+  var B=window.BOTES||{};
+  document.querySelectorAll('.bs-valor[data-j]').forEach(function(e){
+    var j=e.getAttribute('data-j'),p=B[j];
+    if(j==='EDREAMS'){if(p&&p.bote>0){e.innerHTML='<b>'+p.bote.toLocaleString('es-ES')+'<i>€</i></b><small>al mes durante 30 años</small>'}return}
+    if(j==='LNAL'){var n=(p&&p.bote>0)?p.bote:300000;e.innerHTML=boteHTML(n)+'<small>1er premio a la serie</small>';return}
+    if(p&&p.bote>0){e.innerHTML=boteHTML(p.bote);e.title='Sorteo: '+p.diaSemana+' '+p.fecha}
+    else if(p&&p.sinBote&&['EMIL','PRIM','BONO','ELGR'].indexOf(j)>=0){e.innerHTML='<small class="sin-bote">Sin bote</small>'}
+    else e.innerHTML='';
+  });
+}
+function formatearBote(n){return n.toLocaleString('es-ES')+" €"}
+function setBote(id,n){var e=document.getElementById(id);if(!e)return;var sin=(n==null||n<=0);e.innerText=sin?'Sin bote':formatearBote(n);e.classList.toggle('sin',sin)}
+function extra(et,v){return v?'<span>'+et+'</span><b>'+v+'</b>':''}
+async function cargarDatos(){
+  try{const r=await fetch('/api/sorteos?v='+Date.now());if(r.ok){const d=await r.json();if(d&&d.resultados)return d}}catch(e){}
+  const r2=await fetch('sorteos.json?v='+Date.now());
+  if(!r2.ok)throw new Error('HTTP '+r2.status);
+  const d2=await r2.json();d2.meta={directo:false,guardado:true};return d2;
+}
+function estadoDatos(m){
+  var e=document.getElementById('estado-datos');if(!e)return;
+  if(m&&m.manual){e.className='estado-datos';e.innerText='● Datos guardados · última actualización: '+(m.actualizado||'—')}
+  else if(m&&m.directo){e.className='estado-datos ok';e.innerText='● En directo · Loterías y Apuestas del Estado · actualizado a las '+m.actualizado+(m.parcial?' (algún dato guardado)':'')}
+  else if(m&&m.guardado){e.className='estado-datos aviso';e.innerText='● Datos guardados. Abre la web con iniciar-web.bat para verlos en directo'}
+  else{e.className='estado-datos aviso';e.innerText='● Sin conexión a internet: se muestran los últimos datos guardados'+(m&&m.actualizado?' (de las '+m.actualizado+')':'')}
+}
+async function actualizarResultados(){
+  try{
+    const datos=await cargarDatos();
+    estadoDatos(datos.meta);
+    datos.resultados.forEach(function(s){
+      if(s.juegoId==="EMIL"){setTexto('em-fecha',s.fecha);setHTML('em-bolas',mapBolas(s.combinacion));setHTML('em-estrellas',mapEstrellas(s.estrellas));setBote('em-bote',s.boteProximo);setHTML('em-extra',extra('El Millón',s.codigoMillon))}
+      else if(s.juegoId==="PRIM"){setTexto('pr-fecha',s.fecha);setHTML('pr-bolas',mapBolas(s.combinacion.slice(0,6)));setHTML('pr-adicionales',adicionales(s));setBote('pr-bote',s.boteProximo);setHTML('pr-extra',extra('Joker',s.joker))}
+      else if(s.juegoId==="BONO"){setTexto('bl-fecha',s.fecha);setHTML('bl-bolas',mapBolas(s.combinacion.slice(0,6)));setHTML('bl-adicionales',adicionales(s));setBote('bl-bote',s.boteProximo)}
+      else if(s.juegoId==="LNAL"){setTexto('ln-fecha',s.fecha);setTexto('ln-numero',s.combinacion);var r=document.getElementById('ln-reintegro');if(r){if(s.reintegro!=null&&s.reintegro!==''){var multi=String(s.reintegro).length>1;r.style.display='grid';r.innerText=s.reintegro;r.title='Reintegros';r.style.width=multi?'auto':'';r.style.padding=multi?'0 16px':'';r.style.borderRadius=multi?'22px':''}else r.style.display='none'}}
+    });
+    window.BOTES={};datos.proximos.forEach(function(p){window.BOTES[p.juegoId]=p});
+    pintarBotes();
+  }catch(error){
+    console.error("Error al inyectar sorteos:",error);
+    ['em-fecha','pr-fecha','bl-fecha','ln-fecha'].forEach(function(i){setTexto(i,'Datos no disponibles. Abre la web con iniciar-web.bat')});
+    estadoDatos({guardado:true});pintarBotes();
+  }
+}
+window.addEventListener('DOMContentLoaded',function(){
+  actualizarResultados();setInterval(actualizarResultados,180000);
+  var b=document.getElementById('btn-ultimos');
+  if(b)b.addEventListener('click',function(e){var w=window.open('resultados.html','resultados','width=1000,height=900,scrollbars=yes,resizable=yes');if(w){e.preventDefault();w.focus()}});
+});
+</script>
+</body></html>

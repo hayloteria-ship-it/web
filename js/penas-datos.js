@@ -1,0 +1,397 @@
+/* DATOS DE LAS PEÑAS. Archivo gestionado por GESTOR_PENAS.py.
+   No lo edites a mano: usa el programa (cada cambio guarda una copia de seguridad). */
+var PENAS_DATOS = {
+  "euromillones": {
+    "venta": {
+      "fechas": "Viernes 11 de diciembre – Martes 15 de diciembre",
+      "nota": ""
+    },
+    "vigente": {
+      "titulo": "Semana del 4 al 8 de diciembre",
+      "imagen": "",
+      "pdf": "",
+      "combinaciones": [
+        "M8 04,07,17,19,23,28,37,38 * 1 7",
+        "M7 03,14,21,23,24,27,29 * 6 8",
+        "M6 01,06,16,17,22,26 * 1 10"
+      ],
+      "precio_total": "207,50 €",
+      "participaciones": "83",
+      "sorteos": [
+        {
+          "fecha": "Viernes 4 de diciembre",
+          "codigos_millon": [
+            "HZB39023 A 39078, HZB39263 A 39583, HZB39370 A 39375"
+          ],
+          "premios": "0 €",
+          "premio_millon": "Sin premio",
+          "por_participacion": "0 €"
+        },
+        {
+          "fecha": "Martes 8 de diciembre",
+          "codigos_millon": [
+            "HZF12337 A 12392, HZF12411 A 12431, HZF12501 A 12506"
+          ],
+          "premios": "",
+          "premio_millon": "Sin premio",
+          "por_participacion": ""
+        }
+      ],
+      "total_por_participacion": "",
+      "premio_total": true,
+      "combinaciones_web": [
+        "M8   04,07,17,19,23,28,37,38   Est: 1-7",
+        "M7   03,14,21,23,24,27,29   Est: 6-8",
+        "M6   01,06,16,17,22,26   Est: 1-10"
+      ]
+    },
+    "anteriores": [
+      {
+        "titulo": "Semana del 27 de noviembre al 1 de diciembre",
+        "imagen": "",
+        "pdf": "",
+        "combinaciones": [
+          "M8 04,07,17,19,23,28,37,38 * 1 7",
+          "M7 08,20,21,23,27,34,39 * 1 7",
+          "M5+3 07,33,44,45,46 * 2 3 6"
+        ],
+        "precio_total": "200 €",
+        "participaciones": "80",
+        "sorteos": [
+          {
+            "fecha": "Viernes 27 de noviembre",
+            "codigos_millon": [
+              "HTB51835 A 51837, HTB51511 A 51566, HTB51664 A 54684"
+            ],
+            "premios": "79,80 €",
+            "premio_millon": "Sin premio",
+            "por_participacion": "0,95 €"
+          },
+          {
+            "fecha": "Martes 1 de diciembre",
+            "codigos_millon": [
+              "HTF78815 a 78817, HTF78879 a 78899 y HTF78988 a 79043."
+            ],
+            "premios": "47,55 €",
+            "premio_millon": "Sin premio",
+            "por_participacion": "0,55 €"
+          }
+        ],
+        "total_por_participacion": "1,50 €",
+        "premio_total": true,
+        "combinaciones_web": [
+          "M8   04,07,17,19,23,28,37,38   Est: 1-7",
+          "M7   08,20,21,23,27,34,39   Est: 1-7",
+          "M5+3   07,33,44,45,46   Est: 2-3-6"
+        ],
+        "total_auto": true
+      },
+      {
+        "titulo": "Semana del 20 al 24 de noviembre",
+        "imagen": "",
+        "pdf": "",
+        "combinaciones": [
+          "M8 04,07,17,19,23,28,37,38 * 1 7",
+          "M6 13,19,29,35,47,48 * 8 11",
+          "M6 02,09,14,17,31,36 * 1 9",
+          "M6 02,04,06,08,13,21 * 2 10"
+        ],
+        "precio_total": "185 €",
+        "participaciones": "74",
+        "sorteos": [
+          {
+            "fecha": "Viernes 20 de noviembre",
+            "codigos_millon": [
+              "HPV23934 A 23989, HPV24199 A 24204, HPV24282 A 24287, HPV24347 A 24352"
+            ],
+            "premios": "16,40 €",
+            "premio_millon": "Sin premio",
+            "por_participacion": "0,20 €"
+          },
+          {
+            "fecha": "Martes 24 de noviembre",
+            "codigos_millon": [
+              "HPX31357 A 31412, HPX31428 A 31433, HPX31453 A 31458, HX31489 A 31494"
+            ],
+            "premios": "0 €",
+            "premio_millon": "Sin premio",
+            "por_participacion": "0 €"
+          }
+        ],
+        "total_por_participacion": "0,20 €",
+        "premio_total": true,
+        "combinaciones_web": [
+          "M8   04,07,17,19,23,28,37,38   Est: 1-7",
+          "M6   13,19,29,35,47,48   Est: 8-11",
+          "M6   02,09,14,17,31,36   Est: 1-9",
+          "M6   02,04,06,08,13,21   Est: 2-10"
+        ],
+        "total_auto": true
+      },
+      {
+        "titulo": "Semana del 13 al 17 de noviembre",
+        "imagen": "",
+        "combinaciones": [
+          "M8 04,07,17,19,23,28,37,38 * 1 7",
+          "M7 02,08,12,16,17,47,48 * 1 2"
+        ],
+        "precio_total": "192,50 €",
+        "sorteos": [
+          {
+            "fecha": "Viernes 13 de noviembre",
+            "codigos_millon": [
+              "HLW66133 a 66188 y HLW66295 a 66315."
+            ],
+            "premios": "0 €",
+            "premio_millon": "Sin premio.",
+            "por_participacion": "0 €"
+          },
+          {
+            "fecha": "Martes 17 de noviembre",
+            "codigos_millon": [
+              "HMB65309 a 65364 y HMB65405 a 65425."
+            ],
+            "premios": "287 €",
+            "premio_millon": "Sin premio",
+            "por_participacion": "3,55 €"
+          }
+        ],
+        "total_por_participacion": "3,55 €",
+        "pdf": "",
+        "participaciones": "77",
+        "combinaciones_web": [
+          "M8   04,07,17,19,23,28,37,38   Est: 1-7",
+          "M7   02,08,12,16,17,47,48   Est: 1-2"
+        ],
+        "premio_total": true,
+        "total_auto": true
+      },
+      {
+        "titulo": "Semana del 06 al 10 de noviembre",
+        "imagen": "",
+        "combinaciones": [
+          "M8   04,07,17,19,23,28,37,38   Est: 1-7",
+          "M7   01,08,17,24,31,41,49 Est: 3-5",
+          "M6  01,02,03,09,30,45 Est: 9-12",
+          "M5+3  21,29,31,35,49 Est: 1-8-10"
+        ],
+        "precio_total": "215 €",
+        "sorteos": [
+          {
+            "fecha": "Viernes 06 de noviembre",
+            "codigos_millon": [
+              "HHG92940 A 92942, HHG92824 A 92829,HG92702 A92722,HG92481 A 92536"
+            ],
+            "premios": "1,15 €",
+            "premio_millon": "Sin premio"
+          },
+          {
+            "fecha": "Martes 10 de noviembre",
+            "codigos_millon": [
+              "HHK31754 A 31809,HHK31905 A 31925,HHK31956 A 31961,HHK31982 A 31984"
+            ],
+            "premios": "0,65 €",
+            "premio_millon": "Sin premio"
+          }
+        ],
+        "total_por_participacion": "1,80 €",
+        "combinaciones_web": [
+          "M8   04,07,17,19,23,28,37,38   Est: 1-7",
+          "M7   01,08,17,24,31,41,49   Est: 3-5",
+          "M6   01,02,03,09,30,45   Est: 9-12",
+          "M5+3   21,29,31,35,49   Est: 1-8-10"
+        ],
+        "premio_total": false
+      },
+      {
+        "titulo": "Semana del 30 de octubre  al 03 de noviembre",
+        "imagen": "",
+        "combinaciones": [
+          "M8   04,07,17,19,23,28,37,38   Est: 1-7",
+          "M6  03,10,12,36,37,39 Est:  3-5",
+          "M6  02,05,27,28,37,49 Est:  8-9",
+          "M6   05,17,25,31,39,50  Est:  3-4"
+        ],
+        "precio_total": "185 €",
+        "sorteos": [
+          {
+            "fecha": "Viernes 30 de octubre",
+            "codigos_millon": [
+              "HCD46596 a 466541",
+              "HCD46692 a 46697",
+              "HCD46721 a 46726",
+              "HCD46769 a 46774"
+            ],
+            "premios": "1,50 €",
+            "premio_millon": "Sin premio"
+          },
+          {
+            "fecha": "Martes 03 de noviembre",
+            "codigos_millon": [
+              "HCG33348 a 33403,HCG33445 a 33450,HCG33496 a 33501,HCG33535 a 33540"
+            ],
+            "premios": "1,05 €",
+            "premio_millon": "Sin premio"
+          }
+        ],
+        "total_por_participacion": "2,55 €",
+        "combinaciones_web": [
+          "M8   04,07,17,19,23,28,37,38   Est: 1-7",
+          "M6   03,10,12,36,37,39   Est: 3-5",
+          "M6   02,05,27,28,37,49   Est: 8-9",
+          "M6   05,17,25,31,39,50   Est: 3-4"
+        ],
+        "premio_total": false
+      }
+    ]
+  },
+  "golazo": {
+    "venta": {
+      "fechas": "Domingo 06 de diciembre",
+      "nota": ""
+    },
+    "vigente": {
+      "titulo": "Jornada 27",
+      "imagen": "web2/golazo-2026-12-08.jpg",
+      "pdf": "web2/golazo-2026-12-08.pdf",
+      "combinaciones": [
+        "PEÑA GOLAZO JORNADA 27"
+      ],
+      "precio_total": "",
+      "participaciones": "",
+      "sorteos": [
+        {
+          "fecha": "Domingo 06 de diciembre",
+          "codigos_millon": [],
+          "premios": "",
+          "premio_millon": ""
+        }
+      ],
+      "total_por_participacion": "",
+      "combinaciones_web": [
+        "27"
+      ]
+    },
+    "anteriores": [
+      {
+        "titulo": "Jornada 27",
+        "imagen": "web2/golazo-2026-12-02.jpg",
+        "pdf": "",
+        "combinaciones": [
+          "PEÑA GOLAZO JORNADA 27"
+        ],
+        "precio_total": "",
+        "participaciones": "",
+        "sorteos": [
+          {
+            "fecha": "Domingo 6 de diciembre",
+            "codigos_millon": [],
+            "premios": "",
+            "premio_millon": ""
+          }
+        ],
+        "total_por_participacion": "",
+        "combinaciones_web": [
+          "27"
+        ]
+      },
+      {
+        "titulo": "Jornada 25",
+        "imagen": "web2/golazo-2026-11-25.jpg",
+        "pdf": "",
+        "combinaciones": [
+          "PEÑA GOLAZO JORNADA 25"
+        ],
+        "precio_total": "106,50 €",
+        "participaciones": "17",
+        "sorteos": [
+          {
+            "fecha": "Domingo 29 de noviembre",
+            "codigos_millon": [],
+            "premios": "17,67 €",
+            "premio_millon": "",
+            "premios_detalle": [
+              "1 de 11 y 5 de 10"
+            ],
+            "por_participacion": "0,90 €"
+          }
+        ],
+        "total_por_participacion": "0,90 €",
+        "combinaciones_web": [
+          "25"
+        ],
+        "total_auto": true,
+        "calculo_v2": true
+      },
+      {
+        "titulo": "Jornada 23",
+        "imagen": "web2/golazo-2026-11-25-2.jpg",
+        "combinaciones": [
+          "aluua"
+        ],
+        "precio_total": "84,75 €",
+        "sorteos": [
+          {
+            "fecha": "Domingo 23 de noviembre",
+            "codigos_millon": [],
+            "premios": "112 €",
+            "premio_millon": "",
+            "premios_detalle": [
+              "2 premios de 12",
+              "8 premios de 11"
+            ],
+            "por_participacion": "7,20 €"
+          }
+        ],
+        "total_por_participacion": "7,20 €",
+        "pdf": "web2/CARTEL WEB 23.pdf",
+        "participaciones": "14",
+        "combinaciones_web": [
+          "aluua"
+        ],
+        "total_auto": true,
+        "calculo_v2": true
+      },
+      {
+        "titulo": "Jornada 20",
+        "imagen": "web2/golazo-2026-11-12-2.png",
+        "combinaciones": [
+          "PEÑA GOLAZO JORNADA 20"
+        ],
+        "precio_total": "84 €",
+        "sorteos": [
+          {
+            "fecha": "Fin de semana 08 de noviembre",
+            "codigos_millon": [],
+            "premios": "Sin premios",
+            "premio_millon": ""
+          }
+        ],
+        "total_por_participacion": "0 €",
+        "combinaciones_web": [
+          "20"
+        ]
+      },
+      {
+        "titulo": "Jornada 18",
+        "imagen": "web2/golazo-2026-11-12.png",
+        "combinaciones": [
+          "GOLAZO JORNADA 18"
+        ],
+        "precio_total": "88,50 €",
+        "sorteos": [
+          {
+            "fecha": "Fin de semana 01 de noviembre",
+            "codigos_millon": [],
+            "premios": "2 € Premios de 11",
+            "premio_millon": ""
+          }
+        ],
+        "total_por_participacion": "0,35 €",
+        "combinaciones_web": [
+          "GOLAZO   18"
+        ]
+      }
+    ]
+  }
+};

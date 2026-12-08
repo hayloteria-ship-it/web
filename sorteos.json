@@ -1,0 +1,331 @@
+{
+  "proximos": [
+    {
+      "juegoId": "PRIM",
+      "fecha": "10/12/2026",
+      "bote": 13800000,
+      "diaSemana": "Jueves"
+    },
+    {
+      "juegoId": "EMIL",
+      "fecha": "08/12/2026",
+      "bote": 140000000,
+      "diaSemana": "Martes"
+    },
+    {
+      "juegoId": "BONO",
+      "fecha": "08/12/2026",
+      "bote": 1000000,
+      "diaSemana": "Martes"
+    },
+    {
+      "juegoId": "ELGR",
+      "fecha": "13/12/2026",
+      "bote": 25000000,
+      "diaSemana": "Domingo"
+    },
+    {
+      "juegoId": "LNAL",
+      "fecha": "10/12/2026",
+      "bote": 300000,
+      "diaSemana": "Jueves"
+    },
+    {
+      "juegoId": "LOTO",
+      "fecha": "13/12/2026",
+      "bote": 1980000,
+      "diaSemana": "Domingo"
+    },
+    {
+      "juegoId": "QUINIGOL",
+      "fecha": "",
+      "bote": 0,
+      "sinBote": true,
+      "diaSemana": ""
+    }
+  ],
+  "resultados": [
+    {
+      "juegoId": "PRIM",
+      "fecha": "Jueves, 3 de diciembre de 2026",
+      "combinacion": [
+        "07",
+        "20",
+        "28",
+        "32",
+        "41",
+        "42"
+      ],
+      "estrellas": [],
+      "complementario": "22",
+      "reintegro": "1",
+      "boteProximo": 13800000,
+      "joker": "7811044"
+    },
+    {
+      "juegoId": "EMIL",
+      "fecha": "Martes, 1 de diciembre de 2026",
+      "combinacion": [
+        "10",
+        "14",
+        "15",
+        "17",
+        "23"
+      ],
+      "estrellas": [
+        "8",
+        "12"
+      ],
+      "complementario": null,
+      "reintegro": null,
+      "boteProximo": 140000000,
+      "codigoMillon": "HTP20326"
+    },
+    {
+      "juegoId": "BONO",
+      "fecha": "Jueves, 3 de diciembre de 2026",
+      "combinacion": [
+        "03",
+        "13",
+        "15",
+        "18",
+        "45",
+        "46"
+      ],
+      "estrellas": [],
+      "complementario": "24",
+      "reintegro": "5",
+      "boteProximo": 1000000
+    },
+    {
+      "juegoId": "ELGR",
+      "fecha": "Domingo, 29 de noviembre de 2026",
+      "combinacion": [
+        "15",
+        "23",
+        "24",
+        "41",
+        "45"
+      ],
+      "estrellas": [],
+      "complementario": null,
+      "reintegro": null,
+      "boteProximo": 25000000,
+      "clave": "7"
+    },
+    {
+      "juegoId": "EDREAMS",
+      "fecha": "Jueves, 3 de diciembre de 2026",
+      "combinacion": [
+        "13",
+        "21",
+        "26",
+        "35",
+        "37",
+        "38"
+      ],
+      "estrellas": [],
+      "complementario": null,
+      "reintegro": null,
+      "boteProximo": 0,
+      "sueno": "3"
+    },
+    {
+      "juegoId": "LNAL",
+      "fecha": "Jueves, 3 de diciembre de 2026",
+      "combinacion": "53683",
+      "estrellas": [],
+      "complementario": null,
+      "reintegro": null,
+      "boteProximo": 300000
+    },
+    {
+      "juegoId": "LOTO",
+      "fecha": "Domingo, 29 de noviembre de 2026",
+      "combinacion": [
+        "01",
+        "02",
+        "04",
+        "10",
+        "22",
+        "29"
+      ],
+      "estrellas": [],
+      "complementario": null,
+      "reintegro": "3",
+      "boteProximo": 1980000,
+      "caballo": "5"
+    },
+    {
+      "juegoId": "QPLUS",
+      "fecha": "Domingo, 29 de noviembre de 2026",
+      "combinacion": [],
+      "estrellas": [],
+      "complementario": null,
+      "reintegro": null,
+      "boteProximo": 19000,
+      "carreras": [
+        "2",
+        "4",
+        "5",
+        "5",
+        "8"
+      ],
+      "segundo": "2"
+    },
+    {
+      "juegoId": "QUINIELA",
+      "fecha": "Miércoles, 2 de diciembre de 2026",
+      "combinacion": [],
+      "estrellas": [],
+      "complementario": null,
+      "reintegro": null,
+      "boteProximo": 1900000,
+      "partidos": [
+        {
+          "n": 1,
+          "local": "Real Sociedad (M)",
+          "visitante": "Real Madrid (M)",
+          "signo": "2"
+        },
+        {
+          "n": 2,
+          "local": "Albacete (M)",
+          "visitante": "Las Palmas (M)",
+          "signo": "1"
+        },
+        {
+          "n": 3,
+          "local": "FC Cartagena (M)",
+          "visitante": "Elche (M)",
+          "signo": "1"
+        },
+        {
+          "n": 4,
+          "local": "CD Extremadura (M)",
+          "visitante": "Betis (M)",
+          "signo": "2"
+        },
+        {
+          "n": 5,
+          "local": "CD Numancia (M)",
+          "visitante": "Athletic Club (M)",
+          "signo": "2"
+        },
+        {
+          "n": 6,
+          "local": "Mirandés (M)",
+          "visitante": "Leganés (M)",
+          "signo": "1"
+        },
+        {
+          "n": 7,
+          "local": "Almería (M)",
+          "visitante": "Granada (M)",
+          "signo": "2"
+        },
+        {
+          "n": 8,
+          "local": "CF Rayo Majadahonda (M)",
+          "visitante": "Mallorca (M)",
+          "signo": "X"
+        },
+        {
+          "n": 9,
+          "local": "Sestao RC (M)",
+          "visitante": "Villarreal (M)",
+          "signo": "2"
+        },
+        {
+          "n": 10,
+          "local": "CD Atlético Paso (M)",
+          "visitante": "Sevilla (M)",
+          "signo": "2"
+        },
+        {
+          "n": 11,
+          "local": "SD Amorebieta (M)",
+          "visitante": "Osasuna (M)",
+          "signo": "2"
+        },
+        {
+          "n": 12,
+          "local": "R. Zaragoza (M)",
+          "visitante": "Burgos (M)",
+          "signo": "1"
+        },
+        {
+          "n": 13,
+          "local": "CD Coria (M)",
+          "visitante": "Málaga (M)",
+          "signo": "2"
+        },
+        {
+          "n": 14,
+          "local": "R Jaén CF (M)",
+          "visitante": "Valencia (M)",
+          "signo": "2"
+        }
+      ],
+      "pleno": {
+        "local": "Barcelona (M)",
+        "visitante": "At. Madrid (M)",
+        "gl": "2",
+        "gv": "1"
+      }
+    },
+    {
+      "juegoId": "QUINIGOL",
+      "fecha": "Miércoles, 2 de diciembre de 2026",
+      "combinacion": [],
+      "estrellas": [],
+      "complementario": null,
+      "reintegro": null,
+      "boteProximo": null,
+      "partidos": [
+        {
+          "n": 1,
+          "local": "Real Sociedad",
+          "visitante": "Real Madrid",
+          "gl": "0",
+          "gv": "M"
+        },
+        {
+          "n": 2,
+          "local": "Albacete",
+          "visitante": "Las Palmas",
+          "gl": "2",
+          "gv": "1"
+        },
+        {
+          "n": 3,
+          "local": "CD Extremadura",
+          "visitante": "Betis",
+          "gl": "1",
+          "gv": "M"
+        },
+        {
+          "n": 4,
+          "local": "CD Numancia",
+          "visitante": "Athletic Club",
+          "gl": "0",
+          "gv": "2"
+        },
+        {
+          "n": 5,
+          "local": "Sestao RC",
+          "visitante": "Villarreal",
+          "gl": "1",
+          "gv": "2"
+        },
+        {
+          "n": 6,
+          "local": "Barcelona",
+          "visitante": "At. Madrid",
+          "gl": "2",
+          "gv": "1"
+        }
+      ]
+    }
+  ]
+}

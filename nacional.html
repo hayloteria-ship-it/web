@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lotería Nacional · Loteries St. Pere i St. Pau</title>
+<link rel="stylesheet" href="css/estilos.css?v=20261204b"><script src="js/edad.js"></script></head><body>
+<header class="site-header"><div class="header-container">
+<a class="logo" href="index.html">LOTERIES <span>ST. PERE I ST. PAU</span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="nav">Menú</button>
+<nav class="site-nav" id="nav" aria-label="Principal"><a href="index.html#botes">Botes de la Semana</a><a href="index.html#resultados">Resultados</a><a href="premios.html">Tablón de premios</a><a href="penas.html">Peñas</a><a href="nacional.html" aria-current="page">Lotería Nacional</a><a href="empresas.html">Lotería Empresas</a><a href="index.html#contacto">Contacto</a></nav></div></header>
+<main>
+<div class="cols">
+<div class="panel info"><h2>🎫 Lotería Nacional</h2>
+<p>Los jueves y los sábados durante todo el año hay sorteos de la lotería nacional. El jueves el precio es de 3 euros y el sábado de 6 euros, con alguna excepción.</p>
+<p>Hay sorteos especiales que son de 12, 15 y 20 euros como el de Navidad, el Niño….</p>
+<p><strong>Muchos premios le esperan. Tan fácil como elegir un sorteo y seleccionar uno de los números disponibles.</strong></p>
+<p>Comprobada la disponibilidad le enviaremos email de reserva junto a la cuenta corriente donde debe realizar su transferencia o Bizum.</p>
+<p>La reserva no implica confirmación de juego hasta que se le asigne un número de participación electrónico que será efectivo previa confirmación del ingreso en el banco. Es importante hacer su petición e ingreso con tiempo ya que las transferencias entre entidades bancarias tardan de 1 a 2 días. Si el ingreso no se ha producido en 48 horas desde la reserva, se procederá a la venta de los décimos solicitados y a la anulación de la reserva.</p>
+<p style="font-weight:700;color:#003fa0;margin-top:30px">Confirmado el ingreso se procederá al envío de los décimos:</p>
+<ul><li><strong>Por mensajería:</strong> a la dirección que nos indique. Los gastos de envío son a su cargo, le indicaremos precio con el envío asegurado.</li><li><strong>Resguardo electrónico:</strong> Usted dispondrá de una confirmación electrónica detallada de sus décimos indicando el número, fracción y serie.</li><li><strong>Premio:</strong> En caso de premio se abonaría en la cuenta que realizó el ingreso o Bizum descontando los gastos bancarios o en su monedero para posteriores sorteos.</li></ul>
+<p>También puede participar semanalmente en nuestra administración si hay disponibilidad en ventanilla y recoger sus décimos sin coste alguno.</p>
+<p style="font-weight:800;color:#004fc3;font-size:1.4rem;text-align:center;margin-top:35px">¡Suerte a todos!</p></div>
+<div class="stack">
+<div class="panel"><h3>1. Selección de Sorteo y Décimo</h3>
+<div class="field"><label for="sorteo-select">SORTEO DISPONIBLE</label><select id="sorteo-select" onchange="cargarNumerosSorteo()">
+<option value="jueves">Sorteo del Jueves — 3,00 €</option><option value="sabado">Sorteo del Sábado — 6,00 €</option><option value="navidad">Sorteo Especial de Navidad — 20,00 €</option><option value="nino">Sorteo Extraordinario de El Niño — 20,00 €</option></select></div>
+<label>ELIGE UN NÚMERO DISPONIBLE</label><div id="contenedor-numeros" class="numbers"></div></div>
+<div class="panel"><h3>2. Datos de la Petición</h3>
+<form onsubmit="tramitarPedidoNacional(event)">
+<div class="two"><div class="field"><label for="num-elegido">NÚMERO SELECCIONADO</label><input type="text" id="num-elegido" readonly placeholder="Elige uno arriba" style="font:700 1.1rem ui-monospace,Consolas,monospace;background:#E8EBF2"></div>
+<div class="field"><label for="cant-decimos">CANTIDAD DE DÉCIMOS</label><input type="number" id="cant-decimos" min="1" max="10" value="1" required></div></div>
+<div class="field"><label for="cli-nombre">NOMBRE Y APELLIDOS *</label><input type="text" id="cli-nombre" placeholder="Introduce tu nombre completo" required></div>
+<div class="field"><label for="cli-email">EMAIL DE CONTACTO *</label><input type="email" id="cli-email" placeholder="ejemplo@correo.com" required></div>
+<button type="submit" class="btn btn-gold btn-block">Solicitar reserva por WhatsApp</button></form></div>
+</div></div></main>
+<footer class="site-footer"><div id="aviso-pie"></div>
+<div class="pie-fila"><p class="pie-legal">Los logotipos de juegos y loterías utilizados en esta web son propiedad de la Sociedad Estatal de Loterías y Apuestas del Estado (SELAE). Esta web solo hace uso de ellos a modo meramente identificativo para facilitar la elección y selección del apostante.</p>
+<div class="pie-logos"><a href="https://www.juegoseguro.es" target="_blank" rel="noopener" title="Solo mayores de 18 años · Juego seguro"><img src="img/logo-18.png" alt="Solo para mayores de 18 años"></a><a href="https://www.loteriasyapuestas.es" target="_blank" rel="noopener" title="Loterías y Apuestas del Estado"><img src="img/logo-selae-mano.png" alt="Loterías y Apuestas del Estado"></a><a href="https://www.ordenacionjuego.es" target="_blank" rel="noopener" title="Dirección General de Ordenación del Juego"><img class="ancho" src="img/logo-juego-autorizado.png" alt="Juego autorizado"></a><a href="https://www.juegoseguro.es" target="_blank" rel="noopener" title="Juego seguro"><img class="ancho" src="img/logo-juego-seguro.png" alt="Juego seguro"></a></div></div>
+<p>© 2026 Loteries Sant Pere i Sant Pau - Administración Oficial Autorizada Nº 17 de Tarragona · <a href="privacidad.html">Política de privacidad</a></p></footer>
+<a class="wa-float" title="Contactar por WhatsApp" aria-label="Contactar por WhatsApp" href="#"></a>
+<script src="js/comun.js"></script><script src="js/aviso-juego.js?v=20261204b"></script><script>
+// Inventario local síncrono (sin dependencias externas)
+const stockRespaldoNativo={
+ "jueves":[{"numero":"51810","stock":5},{"numero":"46941","stock":5},{"numero":"19322","stock":5},{"numero":"36562","stock":5},{"numero":"10743","stock":5},{"numero":"59153","stock":5},{"numero":"41984","stock":5},{"numero":"37635","stock":5},{"numero":"54716","stock":5},{"numero":"12017","stock":5},{"numero":"32167","stock":5},{"numero":"39557","stock":5},{"numero":"43017","stock":5},{"numero":"08778","stock":5},{"numero":"53518","stock":5},{"numero":"13889","stock":5},{"numero":"42109","stock":5}],
+ "sabado":[{"numero":"35160","stock":5},{"numero":"18011","stock":5},{"numero":"76821","stock":5},{"numero":"19322","stock":5},{"numero":"10743","stock":5},{"numero":"18744","stock":5},{"numero":"21814","stock":5},{"numero":"06915","stock":5},{"numero":"25135","stock":5},{"numero":"32155","stock":5},{"numero":"42085","stock":5},{"numero":"13796","stock":5},{"numero":"12017","stock":5},{"numero":"25837","stock":5},{"numero":"05198","stock":5},{"numero":"08778","stock":5},{"numero":"24738","stock":5},{"numero":"10179","stock":5},{"numero":"15049","stock":5},{"numero":"20939","stock":5},{"numero":"21259","stock":5},{"numero":"21399","stock":5},{"numero":"31619","stock":5}],
+ "navidad":[{"numero":"00117","stock":12},{"numero":"17420","stock":3},{"numero":"49772","stock":8},{"numero":"28517","stock":0}],
+ "nino":[{"numero":"03219","stock":6},{"numero":"12745","stock":2},{"numero":"55671","stock":9},{"numero":"97531","stock":0}]};
+let itemSeleccionadoGlobal=null;
+function cargarNumerosSorteo(){
+  try{
+    const s=document.getElementById('sorteo-select').value,c=document.getElementById('contenedor-numeros');
+    c.innerHTML="";document.getElementById('num-elegido').value="";itemSeleccionadoGlobal=null;
+    (stockRespaldoNativo[s]||[]).forEach(function(item){
+      const b=document.createElement('button');b.type='button';b.className="number-btn";
+      if(item.stock<=0){b.disabled=true;b.innerText=item.numero;b.title="Agotado";c.appendChild(b);return}
+      b.innerText=item.numero;
+      b.onclick=function(){c.querySelectorAll('.number-btn.selected').forEach(function(el){el.classList.remove('selected')});b.classList.add('selected');document.getElementById('num-elegido').value=item.numero;itemSeleccionadoGlobal=item};
+      c.appendChild(b);
+    });
+  }catch(error){console.error("Error al procesar los décimos:",error)}
+}
+function tramitarPedidoNacional(event){
+  event.preventDefault();
+  const sorteo=document.getElementById('sorteo-select').value,numero=document.getElementById('num-elegido').value,
+        cantidad=parseInt(document.getElementById('cant-decimos').value,10),
+        nombre=document.getElementById('cli-nombre').value.trim(),email=document.getElementById('cli-email').value.trim();
+  if(!numero||!itemSeleccionadoGlobal){alert("Por favor, selecciona primero un número disponible del listado superior.");return}
+  if(cantidad>itemSeleccionadoGlobal.stock){alert("Lo sentimos. Solo quedan "+itemSeleccionadoGlobal.stock+" décimo(s) disponible(s) para el número "+numero+".");return}
+  var msg="*Solicitud de Reserva - Lotería Nacional*\n\n• *Sorteo:* "+sorteo+"\n• *Número Décimo:* "+numero+"\n• *Cantidad:* "+cantidad+" décimo(s)\n\n*Datos del Cliente:*\n• *Nombre:* "+nombre+"\n• *Email:* "+email+"\n\nHola, solicito la reserva de estos décimos tras verificar stock disponible en la web. Quedo a la espera de la confirmación bancaria.";
+  abrirWhatsApp(msg);event.target.reset();document.getElementById('num-elegido').value="";cargarNumerosSorteo();
+}
+window.onload=function(){cargarNumerosSorteo()};
+</script>
+</body></html>
