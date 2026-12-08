@@ -275,3 +275,10 @@ html.edad-pendiente{overflow:hidden}html.edad-pendiente body>:not(#puerta-edad){
 #aviso-inicio .aviso-juego{box-shadow:0 0 0 2px #fff,0 20px 60px rgba(0,0,0,.5)}
 #aviso-inicio .ai-cerrar{position:absolute;top:-14px;right:-14px;width:30px;height:30px;border-radius:50%;border:2px solid #000;background:#fff;color:#000;font:700 18px/1 Arial,sans-serif;cursor:pointer;padding:0;z-index:2}
 #aviso-inicio .ai-cerrar:hover{background:#ffcc00}
+
+/* Enlaces a los resultados oficiales (js/oficial.js) */
+.btn-oficial{display:inline-block;padding:8px 14px;border-radius:8px;background:#003fa0;color:#fff!important;font-weight:700;font-size:.9rem;text-decoration:none;border:2px solid #003fa0}
+.btn-oficial:hover{background:#ffcc00;color:#000!important;border-color:#ffcc00}
+.oficial-caja{margin-top:10px}.oficial-caja.grande .btn-oficial,.rp-oficial.grande .btn-oficial{font-size:1.05rem;padding:12px 18px}
+.rp-oficial{display:flex;justify-content:center}
+.bs-oficial{font-size:.85rem;font-weight:700;color:inherit;text-decoration:underline}

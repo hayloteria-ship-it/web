@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Últimos resultados · Loteries St. Pere i St. Pau</title>
-<link rel="stylesheet" href="css/estilos.css?v=20261204b"><script src="js/edad.js"></script></head><body class="ventana-res">
+<link rel="stylesheet" href="css/estilos.css?v=20261208"><script src="js/edad.js"></script></head><body class="ventana-res">
 <header class="rp-top"><b>LOTERIES <span>ST. PERE I ST. PAU</span></b><button type="button" onclick="window.close()">Cerrar ✕</button></header>
 <main class="rp-main"><h1 class="rp-tit">Últimos resultados de cada sorteo</h1><p id="estado-datos" class="estado-datos">Cargando…</p><div id="rp-lista"></div><p class="aviso-legal"><b>Aviso Legal:</b> Esta página web no se hace responsable de los posibles errores u omisiones en la transcripción de los resultados de los sorteos. Las únicas listas oficiales con validez legal son las publicadas por los organismos reguladores correspondientes.</p></main>
 <footer class="site-footer"><div id="aviso-pie"></div>
@@ -9,6 +9,7 @@
 <div class="pie-logos"><a href="https://www.juegoseguro.es" target="_blank" rel="noopener" title="Solo mayores de 18 años · Juego seguro"><img src="img/logo-18.png" alt="Solo para mayores de 18 años"></a><a href="https://www.loteriasyapuestas.es" target="_blank" rel="noopener" title="Loterías y Apuestas del Estado"><img src="img/logo-selae-mano.png" alt="Loterías y Apuestas del Estado"></a><a href="https://www.ordenacionjuego.es" target="_blank" rel="noopener" title="Dirección General de Ordenación del Juego"><img class="ancho" src="img/logo-juego-autorizado.png" alt="Juego autorizado"></a><a href="https://www.juegoseguro.es" target="_blank" rel="noopener" title="Juego seguro"><img class="ancho" src="img/logo-juego-seguro.png" alt="Juego seguro"></a></div></div>
 <p>© 2026 Loteries Sant Pere i Sant Pau - Administración Oficial Autorizada Nº 17 de Tarragona · <a href="privacidad.html">Política de privacidad</a></p></footer>
 <script src="js/aviso-juego.js?v=20261204b"></script>
+<script src="js/oficial.js?v=20261208"></script>
 <script>
 var JUEGOS=[["EMIL","EUROMILLONES","#1b2468"],["PRIM","LA PRIMITIVA","#3f8a4a"],["BONO","BONOLOTO","#7a8a2e"],["ELGR","EL GORDO DE LA PRIMITIVA","#d6384a"],
  ["EDREAMS","EURODREAMS","#7b3f98"],["LNAL","LOTERÍA NACIONAL","#0b7bc4"],["LOTO","LOTOTURF","#dc6b25"],["QPLUS","QUÍNTUPLE PLUS","#e3b13b"],["QUINIELA","LA QUINIELA","#d3202d"],["QUINIGOL","EL QUINIGOL","#6bb9cf"]];
@@ -30,17 +31,20 @@ function cuerpo(s){
   h+=caja('Caballo ganador',s.caballo)+caja('Nº clave',s.clave)+caja('Sueño',s.sueno)+caja('El Millón',s.codigoMillon)+caja('Joker',s.joker);
   return h+'</div>';
 }
-function estado(m){var e=document.getElementById('estado-datos');e.innerText='● Datos oficiales de Loterías y Apuestas del Estado'+((m&&m.actualizado)?' · actualizado el '+m.actualizado:'')}
+function estado(m){var e=document.getElementById('estado-datos');e.innerText='● Resultados oficiales de Loterías y Apuestas del Estado · pulsa «Ver resultado oficial» en cada sorteo'}
 function fechaArchivo(r){var h=r&&r.headers&&r.headers.get('Last-Modified');if(!h)return '';var d=new Date(h);if(isNaN(d))return '';var p=function(n){return(n<10?'0':'')+n};return p(d.getDate())+'/'+p(d.getMonth()+1)+'/'+d.getFullYear()+' a las '+p(d.getHours())+':'+p(d.getMinutes())}
 async function cargar(){
   var d;
   try{var r=await fetch('/api/sorteos?v='+Date.now());if(r.ok){d=await r.json()}}catch(e){}
-  if(!d||!d.resultados){try{var r2=await fetch('sorteos.json?v='+Date.now());d=await r2.json();d.meta={actualizado:fechaArchivo(r2)}}catch(e){document.getElementById('rp-lista').innerHTML='<p>Datos no disponibles en este momento. Vuelve a intentarlo más tarde.</p>';return}}
+  if(!d||!d.resultados){try{var r2=await fetch('sorteos.json?v='+Date.now());d=await r2.json();d.meta={actualizado:fechaArchivo(r2)}}catch(e){d={resultados:[]}}}
   estado(d.meta);
-  var por={};d.resultados.forEach(function(s){por[s.juegoId]=s});
-  document.getElementById('rp-lista').innerHTML=JUEGOS.filter(function(j){return por[j[0]]}).map(function(j){
-    var s=por[j[0]];
-    return '<section class="rp" style="--c:'+j[2]+'"><div class="rp-cab"><span>'+j[1]+'</span><span>'+s.fecha+'</span></div><div class="rp-cuerpo">'+cuerpo(s)+'</div></section>';
+  var por={};(d.resultados||[]).forEach(function(s){por[s.juegoId]=s});
+  document.getElementById('rp-lista').innerHTML=JUEGOS.map(function(j){
+    var s=por[j[0]],u=OFICIAL.ultimaFecha(j[0]),ok=s&&OFICIAL.alDia(j[0],s.fecha);
+    var cab='<div class="rp-cab"><span>'+j[1]+'</span><span>'+(ok?s.fecha:'Sorteo del '+OFICIAL.texto(u))+'</span></div>';
+    var cuer=ok?cuerpo(s)+'<div class="rp-oficial">'+OFICIAL.boton(j[0],'Comprobar en la web oficial')+'</div>'
+               :'<div class="rp-oficial grande">'+OFICIAL.boton(j[0])+'</div>';
+    return '<section class="rp" style="--c:'+j[2]+'">'+cab+'<div class="rp-cuerpo">'+cuer+'</div></section>';
   }).join('');
 }
 window.addEventListener('DOMContentLoaded',function(){cargar();setInterval(cargar,180000)});

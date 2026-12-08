@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Inicio · Loteries St. Pere i St. Pau</title>
-<link rel="stylesheet" href="css/estilos.css?v=20261204b"><script src="js/edad.js"></script></head><body>
+<link rel="stylesheet" href="css/estilos.css?v=20261208"><script src="js/edad.js"></script></head><body>
 <header class="site-header"><div class="header-container">
 <a class="logo" href="index.html">LOTERIES <span>ST. PERE I ST. PAU</span></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menú</button>
@@ -49,7 +49,7 @@
 <div class="pie-logos"><a href="https://www.juegoseguro.es" target="_blank" rel="noopener" title="Solo mayores de 18 años · Juego seguro"><img src="img/logo-18.png" alt="Solo para mayores de 18 años"></a><a href="https://www.loteriasyapuestas.es" target="_blank" rel="noopener" title="Loterías y Apuestas del Estado"><img src="img/logo-selae-mano.png" alt="Loterías y Apuestas del Estado"></a><a href="https://www.ordenacionjuego.es" target="_blank" rel="noopener" title="Dirección General de Ordenación del Juego"><img class="ancho" src="img/logo-juego-autorizado.png" alt="Juego autorizado"></a><a href="https://www.juegoseguro.es" target="_blank" rel="noopener" title="Juego seguro"><img class="ancho" src="img/logo-juego-seguro.png" alt="Juego seguro"></a></div></div>
 <p>© 2026 Loteries Sant Pere i Sant Pau - Administración Oficial Autorizada Nº 17 de Tarragona · <a href="privacidad.html">Política de privacidad</a></p></footer>
 <a class="wa-float" title="Contactar por WhatsApp" aria-label="Contactar por WhatsApp" href="#"></a>
-<script src="js/comun.js"></script><script src="js/aviso-juego.js?v=20261204b"></script><script>
+<script src="js/comun.js"></script><script src="js/aviso-juego.js?v=20261204b"></script><script src="js/oficial.js?v=20261208"></script><script>
 function mapBolas(a){return a.map(function(n){return '<div class="loto-ball">'+n+'</div>'}).join('')}
 function mapEstrellas(a){return a.map(function(e){return '<div class="loto-star">★<span>'+e+'</span></div>'}).join('')}
 function setTexto(id,t){var e=document.getElementById(id);if(e)e.innerText=t}
@@ -62,6 +62,7 @@ function pintarBotes(){
     var j=e.getAttribute('data-j'),p=B[j];
     if(j==='EDREAMS'){if(p&&p.bote>0){e.innerHTML='<b>'+p.bote.toLocaleString('es-ES')+'<i>€</i></b><small>al mes durante 30 años</small>'}return}
     if(j==='LNAL'){var n=(p&&p.bote>0)?p.bote:300000;e.innerHTML=boteHTML(n)+'<small>1er premio a la serie</small>';return}
+    if(p&&!OFICIAL.boteVigente(p.fecha)){e.innerHTML='<a class="bs-oficial" href="https://www.loteriasyapuestas.es/" target="_blank" rel="noopener">Ver bote oficial ↗</a>';return}
     if(p&&p.bote>0){e.innerHTML=boteHTML(p.bote);e.title='Sorteo: '+p.diaSemana+' '+p.fecha}
     else if(p&&p.sinBote&&['EMIL','PRIM','BONO','ELGR'].indexOf(j)>=0){e.innerHTML='<small class="sin-bote">Sin bote</small>'}
     else e.innerHTML='';
@@ -84,22 +85,43 @@ function estadoDatos(m){
   else if(m&&m.guardado){e.className='estado-datos ok';e.innerText='● Datos oficiales de Loterías y Apuestas del Estado'+(m.actualizado?' · actualizado el '+m.actualizado:'')}
   else{e.className='estado-datos aviso';e.innerText='● Sin conexión a internet: se muestran los últimos datos guardados'+(m&&m.actualizado?' (de las '+m.actualizado+')':'')}
 }
+function pintarOficial(j,pre,sinDatos){
+  var tarjeta=document.getElementById(pre+'-fecha');if(!tarjeta)return;tarjeta=tarjeta.closest('.result-card');
+  var caja=tarjeta.querySelector('.oficial-caja');
+  if(!caja){caja=document.createElement('div');caja.className='oficial-caja';tarjeta.firstElementChild.appendChild(caja)}
+  if(sinDatos){
+    setTexto(pre+'-fecha','Sorteo del '+OFICIAL.texto(OFICIAL.ultimaFecha(j)));
+    ['-bolas','-estrellas','-adicionales','-extra'].forEach(function(x){setHTML(pre+x,'')});
+    if(j==='LNAL'){setTexto('ln-numero','');var r=document.getElementById('ln-reintegro');if(r)r.style.display='none';var t=tarjeta.querySelector('.ticket-box');if(t)t.style.display='none'}
+    var b=window.BOTES&&window.BOTES[j],e=document.getElementById(pre+'-bote');
+    if(e){if(b&&b.bote>0&&OFICIAL.boteVigente(b.fecha)){e.innerText=formatearBote(b.bote);e.classList.remove('sin')}else{e.innerHTML='<a class="bs-oficial" href="https://www.loteriasyapuestas.es/" target="_blank" rel="noopener">Ver bote oficial ↗</a>'}}
+    caja.innerHTML=OFICIAL.boton(j);caja.classList.add('grande');
+  }else{
+    if(j==='LNAL'){var t2=tarjeta.querySelector('.ticket-box');if(t2)t2.style.display=''}
+    caja.innerHTML=OFICIAL.boton(j,'Comprobar en la web oficial');caja.classList.remove('grande');
+  }
+}
 async function actualizarResultados(){
   try{
     const datos=await cargarDatos();
     estadoDatos(datos.meta);
+    var TARJ={EMIL:'em',PRIM:'pr',BONO:'bl',LNAL:'ln'},vistos={};
     datos.resultados.forEach(function(s){
+      if(TARJ[s.juegoId]&&!OFICIAL.alDia(s.juegoId,s.fecha))return;     // resultado antiguo: se muestra el enlace oficial
+      vistos[s.juegoId]=1;
       if(s.juegoId==="EMIL"){setTexto('em-fecha',s.fecha);setHTML('em-bolas',mapBolas(s.combinacion));setHTML('em-estrellas',mapEstrellas(s.estrellas));setBote('em-bote',s.boteProximo);setHTML('em-extra',extra('El Millón',s.codigoMillon))}
       else if(s.juegoId==="PRIM"){setTexto('pr-fecha',s.fecha);setHTML('pr-bolas',mapBolas(s.combinacion.slice(0,6)));setHTML('pr-adicionales',adicionales(s));setBote('pr-bote',s.boteProximo);setHTML('pr-extra',extra('Joker',s.joker))}
       else if(s.juegoId==="BONO"){setTexto('bl-fecha',s.fecha);setHTML('bl-bolas',mapBolas(s.combinacion.slice(0,6)));setHTML('bl-adicionales',adicionales(s));setBote('bl-bote',s.boteProximo)}
       else if(s.juegoId==="LNAL"){setTexto('ln-fecha',s.fecha);setTexto('ln-numero',s.combinacion);var r=document.getElementById('ln-reintegro');if(r){if(s.reintegro!=null&&s.reintegro!==''){var multi=String(s.reintegro).length>1;r.style.display='grid';r.innerText=s.reintegro;r.title='Reintegros';r.style.width=multi?'auto':'';r.style.padding=multi?'0 16px':'';r.style.borderRadius=multi?'22px':''}else r.style.display='none'}}
     });
-    window.BOTES={};datos.proximos.forEach(function(p){window.BOTES[p.juegoId]=p});
+    window.BOTES={};(datos.proximos||[]).forEach(function(p){window.BOTES[p.juegoId]=p});
     pintarBotes();
+    Object.keys(TARJ).forEach(function(j){pintarOficial(j,TARJ[j],!vistos[j])});
   }catch(error){
     console.error("Error al inyectar sorteos:",error);
     ['em-fecha','pr-fecha','bl-fecha','ln-fecha'].forEach(function(i){setTexto(i,'Datos no disponibles en este momento')});
     estadoDatos({guardado:true});pintarBotes();
+    [['EMIL','em'],['PRIM','pr'],['BONO','bl'],['LNAL','ln']].forEach(function(t){pintarOficial(t[0],t[1],true)});
   }
 }
 window.addEventListener('DOMContentLoaded',function(){
