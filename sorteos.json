@@ -39,8 +39,9 @@
     {
       "juegoId": "LOTO",
       "fecha": "13/12/2026",
-      "bote": 1980000,
-      "diaSemana": "Domingo"
+      "bote": 0,
+      "diaSemana": "Domingo",
+      "sinBote": true
     },
     {
       "juegoId": "QPLUS",
@@ -172,7 +173,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": "3",
-      "boteProximo": 1980000,
+      "boteProximo": 0,
       "caballo": "5"
     },
     {
