@@ -257,20 +257,27 @@ var PENAS_DATOS = {
       "combinaciones": [
         "PEÑA GOLAZO JORNADA 27"
       ],
-      "precio_total": "",
-      "participaciones": "",
+      "precio_total": "83,25 €",
+      "participaciones": "14",
       "sorteos": [
         {
           "fecha": "Domingo 06 de diciembre",
           "codigos_millon": [],
-          "premios": "",
-          "premio_millon": ""
+          "premios": "121,21 €",
+          "premio_millon": "",
+          "premios_detalle": [
+            "4 premios de 11",
+            "9 premios de 10"
+          ],
+          "por_participacion": "7,75 €"
         }
       ],
-      "total_por_participacion": "",
+      "total_por_participacion": "7,75 €",
       "combinaciones_web": [
         "27"
-      ]
+      ],
+      "total_auto": true,
+      "calculo_v2": true
     },
     "anteriores": [
       {
