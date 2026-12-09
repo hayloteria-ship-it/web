@@ -17,7 +17,13 @@ var OFICIAL = {
     QUINIELA: {f: 'quiniela',     id: 'LAQU', dias: [0], h: 23},
     QUINIGOL: {f: 'quinigol',     id: 'QGOL', dias: [0], h: 23}
   },
+  /* Cambios de calendario de un año concreto (aaaammdd): sorteos que no se celebran y sorteos extraordinarios.
+     Ej.: el 5/12/2026 (sábado) no hubo Lotería Nacional; se celebró el domingo 6/12 a las 21:00 (Día de la Constitución). */
+  CAMBIOS: {
+    LNAL: {quitar: ['20261205'], anadir: {'20261206': 23}}
+  },
   dosCifras: function (n) { return (n < 10 ? '0' : '') + n; },
+  clave8: function (d) { return '' + d.getFullYear() + OFICIAL.dosCifras(d.getMonth() + 1) + OFICIAL.dosCifras(d.getDate()); },
   /* Fecha (Date) del último sorteo ya celebrado y publicado */
   ultimaFecha: function (juego, ahora) {
     var g = OFICIAL.JUEGOS[juego]; if (!g) return null;
@@ -25,20 +31,27 @@ var OFICIAL = {
     for (var i = 0; i < 15; i++) {
       var d = new Date(ahora.getFullYear(), ahora.getMonth(), ahora.getDate() - i);
       var clave = OFICIAL.dosCifras(d.getDate()) + '/' + OFICIAL.dosCifras(d.getMonth() + 1);
-      var hora = null;
-      if (g.especiales && g.especiales[clave] != null) hora = g.especiales[clave];
+      var hora = null, c = OFICIAL.CAMBIOS[juego] || {}, k8 = OFICIAL.clave8(d);
+      if (c.anadir && c.anadir[k8] != null) hora = c.anadir[k8];
+      else if (c.quitar && c.quitar.indexOf(k8) >= 0) continue;
+      else if (g.especiales && g.especiales[clave] != null) hora = g.especiales[clave];
       else if (g.dias.indexOf(d.getDay()) >= 0) hora = (d.getDay() === 6 && g.hSabado) ? g.hSabado : g.h;
       if (hora == null) continue;
       if (i > 0 || ahora.getHours() >= hora) return d;
     }
     return null;
   },
-  url: function (juego, ahora) {
-    var g = OFICIAL.JUEGOS[juego], d = OFICIAL.ultimaFecha(juego, ahora);
-    if (!g || !d) return 'https://www.loteriasyapuestas.es/';
-    return OFICIAL.BASE + g.f + '.html?game_id=' + g.id + '&fecha_sorteo=' +
-      d.getFullYear() + OFICIAL.dosCifras(d.getMonth() + 1) + OFICIAL.dosCifras(d.getDate());
+  /* Sorteo anterior al último (por si el último sale vacío por un cambio de calendario) */
+  anteriorFecha: function (juego, ahora) {
+    var u = OFICIAL.ultimaFecha(juego, ahora);
+    return u ? OFICIAL.ultimaFecha(juego, new Date(u.getFullYear(), u.getMonth(), u.getDate() - 1, 23, 59)) : null;
   },
+  urlFecha: function (juego, d) {
+    var g = OFICIAL.JUEGOS[juego];
+    if (!g || !d) return 'https://www.loteriasyapuestas.es/';
+    return OFICIAL.BASE + g.f + '.html?game_id=' + g.id + '&fecha_sorteo=' + OFICIAL.clave8(d);
+  },
+  url: function (juego, ahora) { return OFICIAL.urlFecha(juego, OFICIAL.ultimaFecha(juego, ahora)); },
   texto: function (d) {
     var dias = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
     return d ? dias[d.getDay()] + ' ' + OFICIAL.dosCifras(d.getDate()) + '/' + OFICIAL.dosCifras(d.getMonth() + 1) + '/' + d.getFullYear() : '';
@@ -66,6 +79,9 @@ var OFICIAL = {
     return d.getTime() > hoy.getTime() || (d.getTime() === hoy.getTime() && ahora.getHours() < 21);
   },
   boton: function (juego, texto) {
-    return '<a class="btn-oficial" href="' + OFICIAL.url(juego) + '" target="_blank" rel="noopener">' + (texto || 'Ver resultado oficial') + ' ↗</a>';
+    var a = OFICIAL.anteriorFecha(juego);
+    return '<a class="btn-oficial" href="' + OFICIAL.url(juego) + '" target="_blank" rel="noopener">' + (texto || 'Ver resultado oficial') + ' ↗</a>' +
+      (a ? '<a class="oficial-anterior" href="' + OFICIAL.urlFecha(juego, a) + '" target="_blank" rel="noopener">¿Sale vacío? Ver sorteo del ' +
+        OFICIAL.texto(a) + '</a>' : '');
   }
 };
