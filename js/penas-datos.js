@@ -66,7 +66,7 @@ var PENAS_DATOS = {
             ],
             "premios": "79,80 €",
             "premio_millon": "Sin premio",
-            "por_participacion": "0,95 €"
+            "por_participacion": "0,90 €"
           },
           {
             "fecha": "Martes 1 de diciembre",
@@ -78,14 +78,14 @@ var PENAS_DATOS = {
             "por_participacion": "0,55 €"
           }
         ],
-        "total_por_participacion": "1,50 €",
+        "total_por_participacion": "1,70 €",
         "premio_total": true,
         "combinaciones_web": [
           "M8   04,07,17,19,23,28,37,38   Est: 1-7",
           "M7   08,20,21,23,27,34,39   Est: 1-7",
           "M5+3   07,33,44,45,46   Est: 2-3-6"
         ],
-        "total_auto": true
+        "total_auto": false
       },
       {
         "titulo": "Semana del 20 al 24 de noviembre",
