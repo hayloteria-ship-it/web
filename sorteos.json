@@ -8,21 +8,22 @@
     },
     {
       "juegoId": "EMIL",
-      "fecha": "08/12/2026",
-      "bote": 140000000,
-      "diaSemana": "Martes"
+      "fecha": "11/12/2026",
+      "bote": 157000000,
+      "diaSemana": "Viernes"
     },
     {
       "juegoId": "BONO",
-      "fecha": "08/12/2026",
-      "bote": 1000000,
-      "diaSemana": "Martes"
+      "fecha": "09/12/2026",
+      "bote": 25000000,
+      "diaSemana": "Miércoles"
     },
     {
       "juegoId": "ELGR",
       "fecha": "13/12/2026",
-      "bote": 25000000,
-      "diaSemana": "Domingo"
+      "bote": 0,
+      "diaSemana": "Domingo",
+      "sinBote": true
     },
     {
       "juegoId": "EDREAMS",
@@ -53,15 +54,15 @@
     {
       "juegoId": "QUINIELA",
       "fecha": "13/12/2026",
-      "bote": 0,
-      "diaSemana": "Domingo",
-      "sinBote": true
+      "bote": 2600000,
+      "diaSemana": "Domingo"
     },
     {
       "juegoId": "QUINIGOL",
       "fecha": "13/12/2026",
-      "bote": 15000,
-      "diaSemana": "Domingo"
+      "bote": 0,
+      "diaSemana": "Domingo",
+      "sinBote": true
     }
   ],
   "resultados": [
@@ -98,7 +99,7 @@
       ],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 140000000,
+      "boteProximo": 157000000,
       "codigoMillon": "HTP20326"
     },
     {
@@ -115,7 +116,7 @@
       "estrellas": [],
       "complementario": "24",
       "reintegro": "5",
-      "boteProximo": 1000000
+      "boteProximo": 25000000
     },
     {
       "juegoId": "ELGR",
@@ -130,7 +131,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 25000000,
+      "boteProximo": 0,
       "clave": "7"
     },
     {
@@ -200,7 +201,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 0,
+      "boteProximo": 2600000,
       "partidos": [
         {
           "n": 1,
@@ -301,7 +302,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 15000,
+      "boteProximo": 0,
       "partidos": [
         {
           "n": 1,

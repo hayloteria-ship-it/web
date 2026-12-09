@@ -41,14 +41,16 @@
 const stockRespaldoNativo={
  "jueves":[{"numero":"51810","stock":5},{"numero":"46941","stock":5},{"numero":"19322","stock":5},{"numero":"36562","stock":5},{"numero":"10743","stock":5},{"numero":"59153","stock":5},{"numero":"41984","stock":5},{"numero":"37635","stock":5},{"numero":"54716","stock":5},{"numero":"12017","stock":5},{"numero":"32167","stock":5},{"numero":"39557","stock":5},{"numero":"43017","stock":5},{"numero":"08778","stock":5},{"numero":"53518","stock":5},{"numero":"13889","stock":5},{"numero":"42109","stock":5}],
  "sabado":[{"numero":"35160","stock":5},{"numero":"18011","stock":5},{"numero":"76821","stock":5},{"numero":"19322","stock":5},{"numero":"10743","stock":5},{"numero":"18744","stock":5},{"numero":"21814","stock":5},{"numero":"06915","stock":5},{"numero":"25135","stock":5},{"numero":"32155","stock":5},{"numero":"42085","stock":5},{"numero":"13796","stock":5},{"numero":"12017","stock":5},{"numero":"25837","stock":5},{"numero":"05198","stock":5},{"numero":"08778","stock":5},{"numero":"24738","stock":5},{"numero":"10179","stock":5},{"numero":"15049","stock":5},{"numero":"20939","stock":5},{"numero":"21259","stock":5},{"numero":"21399","stock":5},{"numero":"31619","stock":5}],
- "navidad":[{"numero":"00117","stock":12},{"numero":"17420","stock":3},{"numero":"49772","stock":8},{"numero":"28517","stock":0}],
- "nino":[{"numero":"03219","stock":6},{"numero":"12745","stock":2},{"numero":"55671","stock":9},{"numero":"97531","stock":0}]};
+ "navidad":[],
+ "nino":[]};
 let itemSeleccionadoGlobal=null;
 function cargarNumerosSorteo(){
   try{
     const s=document.getElementById('sorteo-select').value,c=document.getElementById('contenedor-numeros');
     c.innerHTML="";document.getElementById('num-elegido').value="";itemSeleccionadoGlobal=null;
-    (stockRespaldoNativo[s]||[]).forEach(function(item){
+    var lista=stockRespaldoNativo[s]||[];
+    if(!lista.length){c.innerHTML='<p style="margin:6px 4px;color:#6b7280">No hay números disponibles en la web en este momento. Consúltanos por WhatsApp o en la administración.</p>';return}
+    lista.forEach(function(item){
       const b=document.createElement('button');b.type='button';b.className="number-btn";
       if(item.stock<=0){b.disabled=true;b.innerText=item.numero;b.title="Agotado";c.appendChild(b);return}
       b.innerText=item.numero;

@@ -163,24 +163,6 @@
             "stock": 5
         }
     ],
-    "Especial de Navidad (20 €)": [
-        {
-            "numero": "49772",
-            "stock": 8
-        },
-        {
-            "numero": "54321",
-            "stock": 3
-        }
-    ],
-    "Sorteo de El Niño (20 €)": [
-        {
-            "numero": "03219",
-            "stock": 6
-        },
-        {
-            "numero": "12745",
-            "stock": 0
-        }
-    ]
+    "Especial de Navidad (20 €)": [],
+    "Sorteo de El Niño (20 €)": []
 }
