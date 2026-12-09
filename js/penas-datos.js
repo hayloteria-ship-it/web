@@ -306,30 +306,6 @@ var PENAS_DATOS = {
         "calculo_v2": true
       },
       {
-        "titulo": "Jornada 27",
-        "imagen": "web2/golazo-2026-12-02.jpg",
-        "pdf": "",
-        "combinaciones": [
-          "PEÑA GOLAZO JORNADA 27"
-        ],
-        "precio_total": "83,25 €",
-        "participaciones": "13",
-        "sorteos": [
-          {
-            "fecha": "Domingo 6 de diciembre",
-            "codigos_millon": [],
-            "premios": "",
-            "premio_millon": "",
-            "premios_detalle": [],
-            "por_participacion": ""
-          }
-        ],
-        "total_por_participacion": "",
-        "combinaciones_web": [
-          "27"
-        ]
-      },
-      {
         "titulo": "Jornada 25",
         "imagen": "web2/golazo-2026-11-25.jpg",
         "pdf": "",
