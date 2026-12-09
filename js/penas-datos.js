@@ -271,7 +271,9 @@ var PENAS_DATOS = {
       "total_por_participacion": "",
       "combinaciones_web": [
         "29"
-      ]
+      ],
+      "total_auto": true,
+      "calculo_v2": true
     },
     "anteriores": [
       {
@@ -334,7 +336,7 @@ var PENAS_DATOS = {
         "combinaciones": [
           "PEÑA GOLAZO JORNADA 25"
         ],
-        "precio_total": "106,50 €",
+        "precio_total": "102 €",
         "participaciones": "17",
         "sorteos": [
           {
@@ -353,7 +355,8 @@ var PENAS_DATOS = {
           "25"
         ],
         "total_auto": true,
-        "calculo_v2": true
+        "calculo_v2": true,
+        "participaciones_fijas": true
       },
       {
         "titulo": "Jornada 23",
