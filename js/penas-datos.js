@@ -247,39 +247,62 @@ var PENAS_DATOS = {
   },
   "golazo": {
     "venta": {
-      "fechas": "Domingo 06 de diciembre",
+      "fechas": "Domingo 13 de diciembre",
       "nota": ""
     },
     "vigente": {
-      "titulo": "Jornada 27",
-      "imagen": "web2/golazo-2026-12-08.jpg",
-      "pdf": "web2/golazo-2026-12-08.pdf",
+      "titulo": "Jornada 29",
+      "imagen": "web2/golazo-2026-12-09.png",
+      "pdf": "",
       "combinaciones": [
-        "PEÑA GOLAZO JORNADA 27"
+        "PEÑA GOLAZO JORNADA 29"
       ],
-      "precio_total": "83,25 €",
-      "participaciones": "14",
+      "precio_total": "97,50 €",
+      "participaciones": "17",
       "sorteos": [
         {
-          "fecha": "Domingo 06 de diciembre",
+          "fecha": "Domingo 13 de diciembre",
           "codigos_millon": [],
-          "premios": "121,21 €",
+          "premios": "",
           "premio_millon": "",
-          "premios_detalle": [
-            "4 premios de 11",
-            "9 premios de 10"
-          ],
-          "por_participacion": "7,75 €"
+          "por_participacion": ""
         }
       ],
-      "total_por_participacion": "7,75 €",
+      "total_por_participacion": "",
       "combinaciones_web": [
-        "27"
-      ],
-      "total_auto": true,
-      "calculo_v2": true
+        "29"
+      ]
     },
     "anteriores": [
+      {
+        "titulo": "Jornada 27",
+        "imagen": "web2/golazo-2026-12-08.jpg",
+        "pdf": "web2/golazo-2026-12-08.pdf",
+        "combinaciones": [
+          "PEÑA GOLAZO JORNADA 27"
+        ],
+        "precio_total": "83,25 €",
+        "participaciones": "14",
+        "sorteos": [
+          {
+            "fecha": "Domingo 06 de diciembre",
+            "codigos_millon": [],
+            "premios": "121,21 €",
+            "premio_millon": "",
+            "premios_detalle": [
+              "4 premios de 11",
+              "9 premios de 10"
+            ],
+            "por_participacion": "7,75 €"
+          }
+        ],
+        "total_por_participacion": "7,75 €",
+        "combinaciones_web": [
+          "27"
+        ],
+        "total_auto": true,
+        "calculo_v2": true
+      },
       {
         "titulo": "Jornada 27",
         "imagen": "web2/golazo-2026-12-02.jpg",
