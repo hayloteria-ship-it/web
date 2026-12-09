@@ -32,18 +32,19 @@ var PENAS_DATOS = {
           "codigos_millon": [
             "HZF12337 A 12392, HZF12411 A 12431, HZF12501 A 12506"
           ],
-          "premios": "",
+          "premios": "15,68 €",
           "premio_millon": "Sin premio",
-          "por_participacion": ""
+          "por_participacion": "0,15 €"
         }
       ],
-      "total_por_participacion": "",
+      "total_por_participacion": "0,15 €",
       "premio_total": true,
       "combinaciones_web": [
         "M8   04,07,17,19,23,28,37,38   Est: 1-7",
         "M7   03,14,21,23,24,27,29   Est: 6-8",
         "M6   01,06,16,17,22,26   Est: 1-10"
-      ]
+      ],
+      "total_auto": true
     },
     "anteriores": [
       {
