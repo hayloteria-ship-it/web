@@ -14,9 +14,9 @@
     },
     {
       "juegoId": "BONO",
-      "fecha": "09/12/2026",
-      "bote": 25000000,
-      "diaSemana": "Miércoles"
+      "fecha": "10/12/2026",
+      "bote": 700000,
+      "diaSemana": "Jueves"
     },
     {
       "juegoId": "ELGR",
@@ -116,7 +116,7 @@
       "estrellas": [],
       "complementario": "24",
       "reintegro": "5",
-      "boteProximo": 25000000
+      "boteProximo": 700000
     },
     {
       "juegoId": "ELGR",
