@@ -21,9 +21,8 @@
     {
       "juegoId": "ELGR",
       "fecha": "13/12/2026",
-      "bote": 0,
-      "diaSemana": "Domingo",
-      "sinBote": true
+      "bote": 25000000,
+      "diaSemana": "Domingo"
     },
     {
       "juegoId": "EDREAMS",
@@ -40,16 +39,14 @@
     {
       "juegoId": "LOTO",
       "fecha": "13/12/2026",
-      "bote": 0,
-      "diaSemana": "Domingo",
-      "sinBote": true
+      "bote": 1990000,
+      "diaSemana": "Domingo"
     },
     {
       "juegoId": "QPLUS",
       "fecha": "13/12/2026",
-      "bote": 0,
-      "diaSemana": "Domingo",
-      "sinBote": true
+      "bote": 12000,
+      "diaSemana": "Domingo"
     },
     {
       "juegoId": "QUINIELA",
@@ -131,7 +128,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 0,
+      "boteProximo": 25000000,
       "clave": "7"
     },
     {
@@ -174,7 +171,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": "3",
-      "boteProximo": 0,
+      "boteProximo": 1990000,
       "caballo": "5"
     },
     {
@@ -184,7 +181,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 0,
+      "boteProximo": 12000,
       "carreras": [
         "2",
         "4",
