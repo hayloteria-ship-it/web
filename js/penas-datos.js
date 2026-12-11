@@ -3,50 +3,89 @@
 var PENAS_DATOS = {
   "euromillones": {
     "venta": {
-      "fechas": "Viernes 11 de diciembre – Martes 15 de diciembre",
+      "fechas": "Viernes 18 de diciembre – Martes 22 de diciembre",
       "nota": ""
     },
     "vigente": {
-      "titulo": "Semana del 4 al 8 de diciembre",
+      "titulo": "Semana del 11 al 15 de diciembre",
       "imagen": "",
       "pdf": "",
       "combinaciones": [
         "M8 04,07,17,19,23,28,37,38 * 1 7",
-        "M7 03,14,21,23,24,27,29 * 6 8",
-        "M6 01,06,16,17,22,26 * 1 10"
+        "M7 19,33,40,43,44,49 * 3 4",
+        "M6 04,14,29,32,42,50 * 3 7",
+        "M6 06,09,22,42,43,45 * 10 12"
       ],
-      "precio_total": "207,50 €",
-      "participaciones": "83",
+      "precio_total": "222,50 €",
+      "participaciones": "89",
       "sorteos": [
         {
-          "fecha": "Viernes 4 de diciembre",
+          "fecha": "Viernes 11 de diciembre",
           "codigos_millon": [
-            "HZB39023 A 39078, HZB39263 A 39583, HZB39370 A 39375"
+            "JFG44286 A 44341, JFG44604 A 44624, JFG44286 A 44341"
           ],
-          "premios": "0 €",
+          "premios": "",
           "premio_millon": "Sin premio",
-          "por_participacion": "0 €"
+          "por_participacion": ""
         },
         {
-          "fecha": "Martes 8 de diciembre",
-          "codigos_millon": [
-            "HZF12337 A 12392, HZF12411 A 12431, HZF12501 A 12506"
-          ],
-          "premios": "15,68 €",
+          "fecha": "Martes 15 de diciembre",
+          "codigos_millon": [],
+          "premios": "",
           "premio_millon": "Sin premio",
-          "por_participacion": "0,15 €"
+          "por_participacion": ""
         }
       ],
-      "total_por_participacion": "0,15 €",
+      "total_por_participacion": "",
       "premio_total": true,
       "combinaciones_web": [
         "M8   04,07,17,19,23,28,37,38   Est: 1-7",
-        "M7   03,14,21,23,24,27,29   Est: 6-8",
-        "M6   01,06,16,17,22,26   Est: 1-10"
-      ],
-      "total_auto": true
+        "M7   19,33,40,43,44,49   Est: 3-4",
+        "M6   04,14,29,32,42,50   Est: 3-7",
+        "M6   06,09,22,42,43,45   Est: 10-12"
+      ]
     },
     "anteriores": [
+      {
+        "titulo": "Semana del 4 al 8 de diciembre",
+        "imagen": "",
+        "pdf": "",
+        "combinaciones": [
+          "M8 04,07,17,19,23,28,37,38 * 1 7",
+          "M7 03,14,21,23,24,27,29 * 6 8",
+          "M6 01,06,16,17,22,26 * 1 10"
+        ],
+        "precio_total": "207,50 €",
+        "participaciones": "83",
+        "sorteos": [
+          {
+            "fecha": "Viernes 4 de diciembre",
+            "codigos_millon": [
+              "HZB39023 A 39078, HZB39263 A 39583, HZB39370 A 39375"
+            ],
+            "premios": "0 €",
+            "premio_millon": "Sin premio",
+            "por_participacion": "0 €"
+          },
+          {
+            "fecha": "Martes 8 de diciembre",
+            "codigos_millon": [
+              "HZF12337 A 12392, HZF12411 A 12431, HZF12501 A 12506"
+            ],
+            "premios": "15,68 €",
+            "premio_millon": "Sin premio",
+            "por_participacion": "0,15 €"
+          }
+        ],
+        "total_por_participacion": "0,15 €",
+        "premio_total": true,
+        "combinaciones_web": [
+          "M8   04,07,17,19,23,28,37,38   Est: 1-7",
+          "M7   03,14,21,23,24,27,29   Est: 6-8",
+          "M6   01,06,16,17,22,26   Est: 1-10"
+        ],
+        "total_auto": true
+      },
       {
         "titulo": "Semana del 27 de noviembre al 1 de diciembre",
         "imagen": "",
