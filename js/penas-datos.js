@@ -24,13 +24,15 @@ var PENAS_DATOS = {
           "codigos_millon": [
             "JFG44286 A 44341, JFG44604 A 44624, JFG44286 A 44341"
           ],
-          "premios": "",
+          "premios": "0 €",
           "premio_millon": "Sin premio",
-          "por_participacion": ""
+          "por_participacion": "0 €"
         },
         {
           "fecha": "Martes 15 de diciembre",
-          "codigos_millon": [],
+          "codigos_millon": [
+            "JFJ85665 A 85720, JFF85759 A 85779, JFJ85813 A 85818, JFJ85865 A 85870"
+          ],
           "premios": "",
           "premio_millon": "Sin premio",
           "por_participacion": ""
