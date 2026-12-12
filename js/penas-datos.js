@@ -294,20 +294,21 @@ var PENAS_DATOS = {
     },
     "vigente": {
       "titulo": "Jornada 29",
-      "imagen": "web2/golazo-2026-12-09.png",
-      "pdf": "",
+      "imagen": "web2/golazo-2026-12-12.png",
+      "pdf": "web2/golazo-2026-12-12.pdf",
       "combinaciones": [
         "PEÑA GOLAZO JORNADA 29"
       ],
       "precio_total": "97,50 €",
-      "participaciones": "17",
+      "participaciones": "16",
       "sorteos": [
         {
           "fecha": "Domingo 13 de diciembre",
           "codigos_millon": [],
           "premios": "",
           "premio_millon": "",
-          "por_participacion": ""
+          "por_participacion": "",
+          "premios_detalle": []
         }
       ],
       "total_por_participacion": "",
