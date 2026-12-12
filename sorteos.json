@@ -8,15 +8,15 @@
     },
     {
       "juegoId": "EMIL",
-      "fecha": "11/12/2026",
-      "bote": 157000000,
-      "diaSemana": "Viernes"
+      "fecha": "15/12/2026",
+      "bote": 17000000,
+      "diaSemana": "Martes"
     },
     {
       "juegoId": "BONO",
-      "fecha": "11/12/2026",
-      "bote": 1000000,
-      "diaSemana": "Viernes"
+      "fecha": "12/12/2026",
+      "bote": 1500000,
+      "diaSemana": "Sábado"
     },
     {
       "juegoId": "ELGR",
@@ -33,7 +33,7 @@
     {
       "juegoId": "LNAL",
       "fecha": "12/12/2026",
-      "bote": 300000,
+      "bote": 600000,
       "diaSemana": "Sábado"
     },
     {
@@ -57,9 +57,8 @@
     {
       "juegoId": "QUINIGOL",
       "fecha": "13/12/2026",
-      "bote": 0,
-      "diaSemana": "Domingo",
-      "sinBote": true
+      "bote": 30000,
+      "diaSemana": "Domingo"
     }
   ],
   "resultados": [
@@ -96,7 +95,7 @@
       ],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 157000000,
+      "boteProximo": 17000000,
       "codigoMillon": "HTP20326"
     },
     {
@@ -113,7 +112,7 @@
       "estrellas": [],
       "complementario": "24",
       "reintegro": "5",
-      "boteProximo": 1000000
+      "boteProximo": 1500000
     },
     {
       "juegoId": "ELGR",
@@ -299,7 +298,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 0,
+      "boteProximo": 30000,
       "partidos": [
         {
           "n": 1,
