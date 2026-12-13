@@ -2,9 +2,9 @@
   "proximos": [
     {
       "juegoId": "PRIM",
-      "fecha": "12/12/2026",
-      "bote": 16000000,
-      "diaSemana": "Sábado"
+      "fecha": "14/12/2026",
+      "bote": 16300000,
+      "diaSemana": "Lunes"
     },
     {
       "juegoId": "EMIL",
@@ -14,9 +14,9 @@
     },
     {
       "juegoId": "BONO",
-      "fecha": "12/12/2026",
-      "bote": 1500000,
-      "diaSemana": "Sábado"
+      "fecha": "14/12/2026",
+      "bote": 2000000,
+      "diaSemana": "Lunes"
     },
     {
       "juegoId": "ELGR",
@@ -32,9 +32,9 @@
     },
     {
       "juegoId": "LNAL",
-      "fecha": "12/12/2026",
-      "bote": 600000,
-      "diaSemana": "Sábado"
+      "fecha": "17/12/2026",
+      "bote": 300000,
+      "diaSemana": "Jueves"
     },
     {
       "juegoId": "LOTO",
@@ -51,14 +51,16 @@
     {
       "juegoId": "QUINIELA",
       "fecha": "13/12/2026",
-      "bote": 2600000,
-      "diaSemana": "Domingo"
+      "bote": 0,
+      "diaSemana": "Domingo",
+      "sinBote": true
     },
     {
       "juegoId": "QUINIGOL",
       "fecha": "13/12/2026",
-      "bote": 30000,
-      "diaSemana": "Domingo"
+      "bote": 0,
+      "diaSemana": "Domingo",
+      "sinBote": true
     }
   ],
   "resultados": [
@@ -76,7 +78,7 @@
       "estrellas": [],
       "complementario": "22",
       "reintegro": "1",
-      "boteProximo": 16000000,
+      "boteProximo": 16300000,
       "joker": "7811044"
     },
     {
@@ -112,7 +114,7 @@
       "estrellas": [],
       "complementario": "24",
       "reintegro": "5",
-      "boteProximo": 1500000
+      "boteProximo": 2000000
     },
     {
       "juegoId": "ELGR",
@@ -197,7 +199,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 2600000,
+      "boteProximo": 0,
       "partidos": [
         {
           "n": 1,
@@ -298,7 +300,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 30000,
+      "boteProximo": 0,
       "partidos": [
         {
           "n": 1,
