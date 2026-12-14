@@ -102,6 +102,24 @@ function cambiarPeña(id){
 }
 function cambiarSubVista(v){subVistaActual=v;actualizarBotones();renderizarContenido()}
 function actualizarBotones(){['info','venta','jugada','historial'].forEach(function(v){document.getElementById('tab-'+v).className=subVistaActual===v?'tab active':'tab'})}
-window.onload=function(){cambiarPeña('euromillones')};
+window.onload=function(){
+  /* Enlaces directos (QR de las participaciones):
+     penas.html?pena=euromillones&ver=premios  ->  A por los Euromillones · Combinaciones selladas y premios
+     penas.html?pena=golazo&ver=premios        ->  Peña El Golazo · Combinaciones selladas y premios
+     ver = info | venta | combinacion | premios */
+  var pena='',ver='';
+  try{var q=new URLSearchParams(location.search);pena=(q.get('pena')||'').toLowerCase();ver=(q.get('ver')||'').toLowerCase();}catch(e){}
+  var vistas={info:'info',reserva:'info',venta:'venta',jugada:'jugada',combinacion:'jugada',premios:'historial',historial:'historial',selladas:'historial'};
+  cambiarPeña(pena==='golazo'?'golazo':'euromillones');
+  if(vistas[ver]){
+    cambiarSubVista(vistas[ver]);
+    var t=document.querySelector('.tabs'),R=document.documentElement;
+    var bajar=function(){if(t&&t.scrollIntoView)setTimeout(function(){t.scrollIntoView({behavior:'smooth',block:'start'})},150);};
+    if(R.classList.contains('edad-pendiente')&&window.MutationObserver){  /* esperar a «Sí, soy mayor de 18 años» */
+      var ob=new MutationObserver(function(){if(!R.classList.contains('edad-pendiente')){ob.disconnect();bajar();}});
+      ob.observe(R,{attributes:true,attributeFilter:['class']});
+    }else bajar();
+  }
+};
 </script>
 </body></html>

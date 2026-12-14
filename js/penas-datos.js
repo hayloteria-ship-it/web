@@ -305,13 +305,16 @@ var PENAS_DATOS = {
         {
           "fecha": "Domingo 13 de diciembre",
           "codigos_millon": [],
-          "premios": "",
+          "premios": "6,22 €",
           "premio_millon": "",
-          "por_participacion": "",
-          "premios_detalle": []
+          "por_participacion": "0,30 €",
+          "premios_detalle": [
+            "2 premios de 11",
+            "12 premios de 10"
+          ]
         }
       ],
-      "total_por_participacion": "",
+      "total_por_participacion": "0,30 €",
       "combinaciones_web": [
         "29"
       ],
