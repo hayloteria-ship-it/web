@@ -289,7 +289,7 @@ var PENAS_DATOS = {
   },
   "golazo": {
     "venta": {
-      "fechas": "Domingo 13 de diciembre",
+      "fechas": "Domingo 20 de diciembre",
       "nota": ""
     },
     "vigente": {
