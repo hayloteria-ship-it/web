@@ -15,13 +15,14 @@
     {
       "juegoId": "BONO",
       "fecha": "14/12/2026",
-      "bote": 2000000,
-      "diaSemana": "Lunes"
+      "bote": 0,
+      "diaSemana": "Lunes",
+      "sinBote": true
     },
     {
       "juegoId": "ELGR",
-      "fecha": "13/12/2026",
-      "bote": 25000000,
+      "fecha": "20/12/2026",
+      "bote": 25900000,
       "diaSemana": "Domingo"
     },
     {
@@ -38,29 +39,29 @@
     },
     {
       "juegoId": "LOTO",
-      "fecha": "13/12/2026",
+      "fecha": "20/12/2026",
       "bote": 1990000,
       "diaSemana": "Domingo"
     },
     {
       "juegoId": "QPLUS",
-      "fecha": "13/12/2026",
-      "bote": 12000,
-      "diaSemana": "Domingo"
+      "fecha": "20/12/2026",
+      "bote": 0,
+      "diaSemana": "Domingo",
+      "sinBote": true
     },
     {
       "juegoId": "QUINIELA",
-      "fecha": "13/12/2026",
+      "fecha": "20/12/2026",
       "bote": 0,
       "diaSemana": "Domingo",
       "sinBote": true
     },
     {
       "juegoId": "QUINIGOL",
-      "fecha": "13/12/2026",
-      "bote": 0,
-      "diaSemana": "Domingo",
-      "sinBote": true
+      "fecha": "20/12/2026",
+      "bote": 55000,
+      "diaSemana": "Domingo"
     }
   ],
   "resultados": [
@@ -114,7 +115,7 @@
       "estrellas": [],
       "complementario": "24",
       "reintegro": "5",
-      "boteProximo": 2000000
+      "boteProximo": 0
     },
     {
       "juegoId": "ELGR",
@@ -129,7 +130,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 25000000,
+      "boteProximo": 25900000,
       "clave": "7"
     },
     {
@@ -182,7 +183,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 12000,
+      "boteProximo": 0,
       "carreras": [
         "2",
         "4",
@@ -300,7 +301,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 0,
+      "boteProximo": 55000,
       "partidos": [
         {
           "n": 1,
