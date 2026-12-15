@@ -22,7 +22,7 @@ var PENAS_DATOS = {
         {
           "fecha": "Viernes 11 de diciembre",
           "codigos_millon": [
-            "JFG44286 A 44341, JFG44604 A 44624, JFG44286 A 44341"
+            "JFG44286 A 44341, JFG44604 A 44624, JFG44863 A 44868, JFG44752 A 44757"
           ],
           "premios": "0 €",
           "premio_millon": "Sin premio",
