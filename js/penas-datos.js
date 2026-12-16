@@ -22,7 +22,7 @@ var PENAS_DATOS = {
         {
           "fecha": "Viernes 11 de diciembre",
           "codigos_millon": [
-            "JFG44286 A 44341, JFG44604 A 44624, JFG44863 A 44868, JFG44752 A 44757"
+            "JFG44286 A 44341, JFG44604 A 44624, JFG44286 A 44341"
           ],
           "premios": "0 €",
           "premio_millon": "Sin premio",
@@ -33,19 +33,20 @@ var PENAS_DATOS = {
           "codigos_millon": [
             "JFJ85665 A 85720, JFF85759 A 85779, JFJ85813 A 85818, JFJ85865 A 85870"
           ],
-          "premios": "",
+          "premios": "40,50 €",
           "premio_millon": "Sin premio",
-          "por_participacion": ""
+          "por_participacion": "0,40 €"
         }
       ],
-      "total_por_participacion": "",
+      "total_por_participacion": "0,40 €",
       "premio_total": true,
       "combinaciones_web": [
         "M8   04,07,17,19,23,28,37,38   Est: 1-7",
         "M7   19,33,40,43,44,49   Est: 3-4",
         "M6   04,14,29,32,42,50   Est: 3-7",
         "M6   06,09,22,42,43,45   Est: 10-12"
-      ]
+      ],
+      "total_auto": true
     },
     "anteriores": [
       {
