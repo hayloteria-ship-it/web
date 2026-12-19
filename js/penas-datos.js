@@ -331,35 +331,58 @@ var PENAS_DATOS = {
       "nota": ""
     },
     "vigente": {
-      "titulo": "Jornada 29",
-      "imagen": "web2/golazo-2026-12-12.png",
-      "pdf": "web2/golazo-2026-12-12.pdf",
+      "titulo": "Jornada 30",
+      "imagen": "web2/golazo-2026-12-19.jpg",
+      "pdf": "web2/golazo-2026-12-19.pdf",
       "combinaciones": [
-        "PEÑA GOLAZO JORNADA 29"
+        "PEÑA GOLAZO JORNADA 30"
       ],
-      "precio_total": "97,50 €",
-      "participaciones": "16",
+      "precio_total": "84,75 €",
+      "participaciones": "14",
       "sorteos": [
         {
-          "fecha": "Domingo 13 de diciembre",
+          "fecha": "Domingo 20 de diciembre",
           "codigos_millon": [],
-          "premios": "6,22 €",
+          "premios": "",
           "premio_millon": "",
-          "por_participacion": "0,30 €",
-          "premios_detalle": [
-            "2 premios de 11",
-            "12 premios de 10"
-          ]
+          "por_participacion": ""
         }
       ],
-      "total_por_participacion": "0,30 €",
+      "total_por_participacion": "",
       "combinaciones_web": [
-        "29"
-      ],
-      "total_auto": true,
-      "calculo_v2": true
+        "30"
+      ]
     },
     "anteriores": [
+      {
+        "titulo": "Jornada 29",
+        "imagen": "web2/golazo-2026-12-12.png",
+        "pdf": "web2/golazo-2026-12-12.pdf",
+        "combinaciones": [
+          "PEÑA GOLAZO JORNADA 29"
+        ],
+        "precio_total": "97,50 €",
+        "participaciones": "16",
+        "sorteos": [
+          {
+            "fecha": "Domingo 13 de diciembre",
+            "codigos_millon": [],
+            "premios": "6,22 €",
+            "premio_millon": "",
+            "por_participacion": "0,30 €",
+            "premios_detalle": [
+              "2 premios de 11",
+              "12 premios de 10"
+            ]
+          }
+        ],
+        "total_por_participacion": "0,30 €",
+        "combinaciones_web": [
+          "29"
+        ],
+        "total_auto": true,
+        "calculo_v2": true
+      },
       {
         "titulo": "Jornada 27",
         "imagen": "web2/golazo-2026-12-08.jpg",
