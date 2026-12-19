@@ -22,13 +22,15 @@ var PENAS_DATOS = {
           "codigos_millon": [
             "JJD52192 A 52247, JJD52418 A 52438"
           ],
-          "premios": "",
+          "premios": "0 €",
           "premio_millon": "Sin premio",
-          "por_participacion": ""
+          "por_participacion": "0 €"
         },
         {
           "fecha": "Martes 22 de diciembre",
-          "codigos_millon": [],
+          "codigos_millon": [
+            "JJG92055 A 922110, JJG92142 A 92162"
+          ],
           "premios": "",
           "premio_millon": "Sin premio",
           "por_participacion": ""
