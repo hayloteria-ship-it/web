@@ -8,15 +8,15 @@
     },
     {
       "juegoId": "EMIL",
-      "fecha": "18/12/2026",
-      "bote": 28000000,
-      "diaSemana": "Viernes"
+      "fecha": "22/12/2026",
+      "bote": 38000000,
+      "diaSemana": "Martes"
     },
     {
       "juegoId": "BONO",
-      "fecha": "18/12/2026",
-      "bote": 1000000,
-      "diaSemana": "Viernes"
+      "fecha": "19/12/2026",
+      "bote": 1600000,
+      "diaSemana": "Sábado"
     },
     {
       "juegoId": "ELGR",
@@ -95,7 +95,7 @@
       ],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 28000000,
+      "boteProximo": 38000000,
       "codigoMillon": "HTP20326"
     },
     {
@@ -112,7 +112,7 @@
       "estrellas": [],
       "complementario": "24",
       "reintegro": "5",
-      "boteProximo": 1000000
+      "boteProximo": 1600000
     },
     {
       "juegoId": "ELGR",
