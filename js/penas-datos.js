@@ -331,11 +331,11 @@ var PENAS_DATOS = {
       "nota": ""
     },
     "vigente": {
-      "titulo": "Jornada 30",
-      "imagen": "web2/golazo-2026-12-19.jpg",
-      "pdf": "web2/golazo-2026-12-19.pdf",
+      "titulo": "Jornada 31",
+      "imagen": "web2/golazo-2026-12-20.jpg",
+      "pdf": "web2/golazo-2026-12-20.pdf",
       "combinaciones": [
-        "PEÑA GOLAZO JORNADA 30"
+        "PEÑA GOLAZO JORNADA 31"
       ],
       "precio_total": "84,75 €",
       "participaciones": "14",
@@ -350,8 +350,10 @@ var PENAS_DATOS = {
       ],
       "total_por_participacion": "",
       "combinaciones_web": [
-        "30"
-      ]
+        "31"
+      ],
+      "total_auto": true,
+      "calculo_v2": true
     },
     "anteriores": [
       {
