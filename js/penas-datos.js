@@ -333,7 +333,7 @@ var PENAS_DATOS = {
     "vigente": {
       "titulo": "Jornada 31",
       "imagen": "web2/golazo-2026-12-20.jpg",
-      "pdf": "web2/golazo-2026-12-20.pdf",
+      "pdf": "web2/golazo-2026-12-20-2.pdf",
       "combinaciones": [
         "PEÑA GOLAZO JORNADA 31"
       ],
@@ -345,7 +345,8 @@ var PENAS_DATOS = {
           "codigos_millon": [],
           "premios": "",
           "premio_millon": "",
-          "por_participacion": ""
+          "por_participacion": "",
+          "premios_detalle": []
         }
       ],
       "total_por_participacion": "",
