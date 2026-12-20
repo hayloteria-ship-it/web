@@ -332,7 +332,7 @@ var PENAS_DATOS = {
     },
     "vigente": {
       "titulo": "Jornada 31",
-      "imagen": "web2/golazo-2026-12-20.jpg",
+      "imagen": "web2/golazo-2026-12-20-2.jpg",
       "pdf": "web2/golazo-2026-12-20-2.pdf",
       "combinaciones": [
         "PEÑA GOLAZO JORNADA 31"
