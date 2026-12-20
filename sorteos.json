@@ -2,9 +2,9 @@
   "proximos": [
     {
       "juegoId": "PRIM",
-      "fecha": "19/12/2026",
-      "bote": 19800000,
-      "diaSemana": "Sábado"
+      "fecha": "21/12/2026",
+      "bote": 21000000,
+      "diaSemana": "Lunes"
     },
     {
       "juegoId": "EMIL",
@@ -14,9 +14,9 @@
     },
     {
       "juegoId": "BONO",
-      "fecha": "19/12/2026",
-      "bote": 1600000,
-      "diaSemana": "Sábado"
+      "fecha": "21/12/2026",
+      "bote": 2000000,
+      "diaSemana": "Lunes"
     },
     {
       "juegoId": "ELGR",
@@ -32,33 +32,37 @@
     },
     {
       "juegoId": "LNAL",
-      "fecha": "19/12/2026",
+      "fecha": "24/12/2026",
       "bote": 4000000,
-      "diaSemana": "Sábado"
+      "diaSemana": "Jueves"
     },
     {
       "juegoId": "LOTO",
       "fecha": "20/12/2026",
-      "bote": 1990000,
-      "diaSemana": "Domingo"
+      "bote": 0,
+      "diaSemana": "Domingo",
+      "sinBote": true
     },
     {
       "juegoId": "QPLUS",
       "fecha": "20/12/2026",
-      "bote": 18000,
-      "diaSemana": "Domingo"
+      "bote": 0,
+      "diaSemana": "Domingo",
+      "sinBote": true
     },
     {
       "juegoId": "QUINIELA",
       "fecha": "20/12/2026",
-      "bote": 1300000,
-      "diaSemana": "Domingo"
+      "bote": 0,
+      "diaSemana": "Domingo",
+      "sinBote": true
     },
     {
       "juegoId": "QUINIGOL",
       "fecha": "20/12/2026",
-      "bote": 25000,
-      "diaSemana": "Domingo"
+      "bote": 0,
+      "diaSemana": "Domingo",
+      "sinBote": true
     }
   ],
   "resultados": [
@@ -76,7 +80,7 @@
       "estrellas": [],
       "complementario": "22",
       "reintegro": "1",
-      "boteProximo": 19800000,
+      "boteProximo": 21000000,
       "joker": "7811044"
     },
     {
@@ -112,7 +116,7 @@
       "estrellas": [],
       "complementario": "24",
       "reintegro": "5",
-      "boteProximo": 1600000
+      "boteProximo": 2000000
     },
     {
       "juegoId": "ELGR",
@@ -170,7 +174,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": "3",
-      "boteProximo": 1990000,
+      "boteProximo": 0,
       "caballo": "5"
     },
     {
@@ -180,7 +184,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 18000,
+      "boteProximo": 0,
       "carreras": [
         "2",
         "4",
@@ -197,7 +201,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 1300000,
+      "boteProximo": 0,
       "partidos": [
         {
           "n": 1,
@@ -298,7 +302,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 25000,
+      "boteProximo": 0,
       "partidos": [
         {
           "n": 1,
