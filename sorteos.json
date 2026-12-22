@@ -2,9 +2,9 @@
   "proximos": [
     {
       "juegoId": "PRIM",
-      "fecha": "21/12/2026",
-      "bote": 21000000,
-      "diaSemana": "Lunes"
+      "fecha": "24/12/2026",
+      "bote": 23000000,
+      "diaSemana": "Jueves"
     },
     {
       "juegoId": "EMIL",
@@ -14,10 +14,9 @@
     },
     {
       "juegoId": "BONO",
-      "fecha": "21/12/2026",
-      "bote": 0,
-      "diaSemana": "Lunes",
-      "sinBote": true
+      "fecha": "22/12/2026",
+      "bote": 600000,
+      "diaSemana": "Martes"
     },
     {
       "juegoId": "ELGR",
@@ -27,14 +26,14 @@
     },
     {
       "juegoId": "EDREAMS",
-      "fecha": "21/12/2026",
+      "fecha": "24/12/2026",
       "bote": 20000,
-      "diaSemana": "Lunes"
+      "diaSemana": "Jueves"
     },
     {
       "juegoId": "LNAL",
       "fecha": "24/12/2026",
-      "bote": 4000000,
+      "bote": 300000,
       "diaSemana": "Jueves"
     },
     {
@@ -79,7 +78,7 @@
       "estrellas": [],
       "complementario": "22",
       "reintegro": "1",
-      "boteProximo": 21000000,
+      "boteProximo": 23000000,
       "joker": "7811044"
     },
     {
@@ -115,7 +114,7 @@
       "estrellas": [],
       "complementario": "24",
       "reintegro": "5",
-      "boteProximo": 0
+      "boteProximo": 600000
     },
     {
       "juegoId": "ELGR",
