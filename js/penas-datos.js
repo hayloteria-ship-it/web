@@ -327,7 +327,7 @@ var PENAS_DATOS = {
   },
   "golazo": {
     "venta": {
-      "fechas": "Domingo 03 de enero",
+      "fechas": "Domingo 20 de diciembre",
       "nota": ""
     },
     "vigente": {
@@ -343,13 +343,15 @@ var PENAS_DATOS = {
         {
           "fecha": "Domingo 20 de diciembre",
           "codigos_millon": [],
-          "premios": "",
+          "premios": "13,02 €",
           "premio_millon": "",
-          "por_participacion": "",
-          "premios_detalle": []
+          "por_participacion": "0,80 €",
+          "premios_detalle": [
+            "3 Premios de 12."
+          ]
         }
       ],
-      "total_por_participacion": "",
+      "total_por_participacion": "0,80 €",
       "combinaciones_web": [
         "31"
       ],
