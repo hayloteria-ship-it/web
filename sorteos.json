@@ -8,15 +8,15 @@
     },
     {
       "juegoId": "EMIL",
-      "fecha": "22/12/2026",
-      "bote": 38000000,
-      "diaSemana": "Martes"
+      "fecha": "25/12/2026",
+      "bote": 54000000,
+      "diaSemana": "Viernes"
     },
     {
       "juegoId": "BONO",
-      "fecha": "22/12/2026",
-      "bote": 600000,
-      "diaSemana": "Martes"
+      "fecha": "23/12/2026",
+      "bote": 1100000,
+      "diaSemana": "Miércoles"
     },
     {
       "juegoId": "ELGR",
@@ -45,9 +45,8 @@
     {
       "juegoId": "QPLUS",
       "fecha": "27/12/2026",
-      "bote": 0,
-      "diaSemana": "Domingo",
-      "sinBote": true
+      "bote": 26000,
+      "diaSemana": "Domingo"
     },
     {
       "juegoId": "QUINIELA",
@@ -97,7 +96,7 @@
       ],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 38000000,
+      "boteProximo": 54000000,
       "codigoMillon": "HTP20326"
     },
     {
@@ -114,7 +113,7 @@
       "estrellas": [],
       "complementario": "24",
       "reintegro": "5",
-      "boteProximo": 600000
+      "boteProximo": 1100000
     },
     {
       "juegoId": "ELGR",
@@ -182,7 +181,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 0,
+      "boteProximo": 26000,
       "carreras": [
         "2",
         "4",
