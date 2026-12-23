@@ -31,17 +31,18 @@ var PENAS_DATOS = {
           "codigos_millon": [
             "JJG92055 A 922110, JJG92142 A 92162"
           ],
-          "premios": "",
+          "premios": "38,20 €",
           "premio_millon": "Sin premio",
-          "por_participacion": ""
+          "por_participacion": "0,45 €"
         }
       ],
-      "total_por_participacion": "",
+      "total_por_participacion": "0,45 €",
       "premio_total": true,
       "combinaciones_web": [
         "M8   04,07,17,19,23,28,37,38   Est: 1-7",
         "M7   03,07,19,21,35,40,41   Est: 5-9"
-      ]
+      ],
+      "total_auto": true
     },
     "anteriores": [
       {
