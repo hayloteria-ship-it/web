@@ -3,48 +3,83 @@
 var PENAS_DATOS = {
   "euromillones": {
     "venta": {
-      "fechas": "Viernes 25 de diciembre – Martes 29 de diciembre",
+      "fechas": "Viernes 01 de enero – Martes 05 de enero",
       "nota": ""
     },
     "vigente": {
-      "titulo": "Semana del 18 al 22 de diciembre",
+      "titulo": "Semana del 25 al 29 de diciembre",
       "imagen": "",
       "pdf": "",
       "combinaciones": [
         "M8 04,07,17,19,23,28,37,38 * 1 7",
-        "M7 03,07,19,21,35,40,41 * 5 9"
+        "M7 02,05,06,11,18,20,45 * 1 2"
       ],
       "precio_total": "192,50 €",
       "participaciones": "77",
       "sorteos": [
         {
-          "fecha": "Viernes 18 de diciembre",
+          "fecha": "Viernes 25 de diciembre",
           "codigos_millon": [
-            "JJD52192 A 52247, JJD52418 A 52438"
+            "JLV81852 A 81907, JLV81934 A 81954"
           ],
-          "premios": "0 €",
+          "premios": "",
           "premio_millon": "Sin premio",
-          "por_participacion": "0 €"
+          "por_participacion": ""
         },
         {
-          "fecha": "Martes 22 de diciembre",
-          "codigos_millon": [
-            "JJG92055 A 922110, JJG92142 A 92162"
-          ],
-          "premios": "38,20 €",
+          "fecha": "Martes 29 de diciembre",
+          "codigos_millon": [],
+          "premios": "",
           "premio_millon": "Sin premio",
-          "por_participacion": "0,45 €"
+          "por_participacion": ""
         }
       ],
-      "total_por_participacion": "0,45 €",
+      "total_por_participacion": "",
       "premio_total": true,
       "combinaciones_web": [
         "M8   04,07,17,19,23,28,37,38   Est: 1-7",
-        "M7   03,07,19,21,35,40,41   Est: 5-9"
-      ],
-      "total_auto": true
+        "M7   02,05,06,11,18,20,45   Est: 1-2"
+      ]
     },
     "anteriores": [
+      {
+        "titulo": "Semana del 18 al 22 de diciembre",
+        "imagen": "",
+        "pdf": "",
+        "combinaciones": [
+          "M8 04,07,17,19,23,28,37,38 * 1 7",
+          "M7 03,07,19,21,35,40,41 * 5 9"
+        ],
+        "precio_total": "192,50 €",
+        "participaciones": "77",
+        "sorteos": [
+          {
+            "fecha": "Viernes 18 de diciembre",
+            "codigos_millon": [
+              "JJD52192 A 52247, JJD52418 A 52438"
+            ],
+            "premios": "0 €",
+            "premio_millon": "Sin premio",
+            "por_participacion": "0 €"
+          },
+          {
+            "fecha": "Martes 22 de diciembre",
+            "codigos_millon": [
+              "JJG92055 A 922110, JJG92142 A 92162"
+            ],
+            "premios": "38,20 €",
+            "premio_millon": "Sin premio",
+            "por_participacion": "0,45 €"
+          }
+        ],
+        "total_por_participacion": "0,45 €",
+        "premio_total": true,
+        "combinaciones_web": [
+          "M8   04,07,17,19,23,28,37,38   Est: 1-7",
+          "M7   03,07,19,21,35,40,41   Est: 5-9"
+        ],
+        "total_auto": true
+      },
       {
         "titulo": "Semana del 11 al 15 de diciembre",
         "imagen": "",
