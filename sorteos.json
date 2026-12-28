@@ -2,9 +2,9 @@
   "proximos": [
     {
       "juegoId": "PRIM",
-      "fecha": "26/12/2026",
-      "bote": 24000000,
-      "diaSemana": "Sábado"
+      "fecha": "28/12/2026",
+      "bote": 25500000,
+      "diaSemana": "Lunes"
     },
     {
       "juegoId": "EMIL",
@@ -14,15 +14,14 @@
     },
     {
       "juegoId": "BONO",
-      "fecha": "26/12/2026",
-      "bote": 0,
-      "diaSemana": "Sábado",
-      "sinBote": true
+      "fecha": "28/12/2026",
+      "bote": 600000,
+      "diaSemana": "Lunes"
     },
     {
       "juegoId": "ELGR",
-      "fecha": "27/12/2026",
-      "bote": 26700000,
+      "fecha": "03/01/2027",
+      "bote": 27500000,
       "diaSemana": "Domingo"
     },
     {
@@ -33,33 +32,34 @@
     },
     {
       "juegoId": "LNAL",
-      "fecha": "26/12/2026",
+      "fecha": "31/12/2026",
       "bote": 300000,
-      "diaSemana": "Sábado"
+      "diaSemana": "Jueves"
     },
     {
       "juegoId": "LOTO",
-      "fecha": "27/12/2026",
-      "bote": 2010000,
-      "diaSemana": "Domingo"
-    },
-    {
-      "juegoId": "QPLUS",
-      "fecha": "27/12/2026",
-      "bote": 26000,
-      "diaSemana": "Domingo"
-    },
-    {
-      "juegoId": "QUINIELA",
-      "fecha": "27/12/2026",
+      "fecha": "03/01/2027",
       "bote": 0,
       "diaSemana": "Domingo",
       "sinBote": true
     },
     {
+      "juegoId": "QPLUS",
+      "fecha": "03/01/2027",
+      "bote": 0,
+      "diaSemana": "Domingo",
+      "sinBote": true
+    },
+    {
+      "juegoId": "QUINIELA",
+      "fecha": "03/01/2027",
+      "bote": 1100000,
+      "diaSemana": "Domingo"
+    },
+    {
       "juegoId": "QUINIGOL",
-      "fecha": "27/12/2026",
-      "bote": 35000,
+      "fecha": "03/01/2027",
+      "bote": 40000,
       "diaSemana": "Domingo"
     }
   ],
@@ -78,7 +78,7 @@
       "estrellas": [],
       "complementario": "22",
       "reintegro": "1",
-      "boteProximo": 24000000,
+      "boteProximo": 25500000,
       "joker": "7811044"
     },
     {
@@ -114,7 +114,7 @@
       "estrellas": [],
       "complementario": "24",
       "reintegro": "5",
-      "boteProximo": 0
+      "boteProximo": 600000
     },
     {
       "juegoId": "ELGR",
@@ -129,7 +129,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 26700000,
+      "boteProximo": 27500000,
       "clave": "7"
     },
     {
@@ -172,7 +172,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": "3",
-      "boteProximo": 2010000,
+      "boteProximo": 0,
       "caballo": "5"
     },
     {
@@ -182,7 +182,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 26000,
+      "boteProximo": 0,
       "carreras": [
         "2",
         "4",
@@ -199,7 +199,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 0,
+      "boteProximo": 1100000,
       "partidos": [
         {
           "n": 1,
@@ -300,7 +300,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 35000,
+      "boteProximo": 40000,
       "partidos": [
         {
           "n": 1,
