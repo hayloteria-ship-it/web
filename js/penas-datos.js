@@ -22,13 +22,15 @@ var PENAS_DATOS = {
           "codigos_millon": [
             "JLV81852 A 81907, JLV81934 A 81954"
           ],
-          "premios": "",
+          "premios": "0 €",
           "premio_millon": "Sin premio",
-          "por_participacion": ""
+          "por_participacion": "0 €"
         },
         {
           "fecha": "Martes 29 de diciembre",
-          "codigos_millon": [],
+          "codigos_millon": [
+            "JMJ69317 A 69372, JMJ69395 A 69415"
+          ],
           "premios": "",
           "premio_millon": "Sin premio",
           "por_participacion": ""
