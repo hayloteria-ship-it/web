@@ -31,17 +31,18 @@ var PENAS_DATOS = {
           "codigos_millon": [
             "JMJ69317 A 69372, JMJ69395 A 69415"
           ],
-          "premios": "",
+          "premios": "0 €",
           "premio_millon": "Sin premio",
-          "por_participacion": ""
+          "por_participacion": "0 €"
         }
       ],
-      "total_por_participacion": "",
+      "total_por_participacion": "0 €",
       "premio_total": true,
       "combinaciones_web": [
         "M8   04,07,17,19,23,28,37,38   Est: 1-7",
         "M7   02,05,06,11,18,20,45   Est: 1-2"
-      ]
+      ],
+      "total_auto": true
     },
     "anteriores": [
       {
