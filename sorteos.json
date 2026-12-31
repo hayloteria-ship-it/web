@@ -14,9 +14,10 @@
     },
     {
       "juegoId": "BONO",
-      "fecha": "30/12/2026",
-      "bote": 1500000,
-      "diaSemana": "Miércoles"
+      "fecha": "31/12/2026",
+      "bote": 0,
+      "diaSemana": "Jueves",
+      "sinBote": true
     },
     {
       "juegoId": "ELGR",
@@ -39,13 +40,13 @@
     {
       "juegoId": "LOTO",
       "fecha": "03/01/2027",
-      "bote": 2020000,
+      "bote": 2030000,
       "diaSemana": "Domingo"
     },
     {
       "juegoId": "QPLUS",
       "fecha": "03/01/2027",
-      "bote": 16000,
+      "bote": 24000,
       "diaSemana": "Domingo"
     },
     {
@@ -112,7 +113,7 @@
       "estrellas": [],
       "complementario": "24",
       "reintegro": "5",
-      "boteProximo": 1500000
+      "boteProximo": 0
     },
     {
       "juegoId": "ELGR",
@@ -170,7 +171,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": "3",
-      "boteProximo": 2020000,
+      "boteProximo": 2030000,
       "caballo": "5"
     },
     {
@@ -180,7 +181,7 @@
       "estrellas": [],
       "complementario": null,
       "reintegro": null,
-      "boteProximo": 16000,
+      "boteProximo": 24000,
       "carreras": [
         "2",
         "4",
