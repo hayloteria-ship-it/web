@@ -2,9 +2,9 @@
   "proximos": [
     {
       "juegoId": "PRIM",
-      "fecha": "31/12/2026",
-      "bote": 27500000,
-      "diaSemana": "Jueves"
+      "fecha": "02/01/2027",
+      "bote": 30000000,
+      "diaSemana": "Sábado"
     },
     {
       "juegoId": "EMIL",
@@ -14,9 +14,9 @@
     },
     {
       "juegoId": "BONO",
-      "fecha": "31/12/2026",
+      "fecha": "01/01/2027",
       "bote": 0,
-      "diaSemana": "Jueves",
+      "diaSemana": "Viernes",
       "sinBote": true
     },
     {
@@ -27,15 +27,15 @@
     },
     {
       "juegoId": "EDREAMS",
-      "fecha": "31/12/2026",
+      "fecha": "04/01/2027",
       "bote": 20000,
-      "diaSemana": "Jueves"
+      "diaSemana": "Lunes"
     },
     {
       "juegoId": "LNAL",
-      "fecha": "31/12/2026",
-      "bote": 300000,
-      "diaSemana": "Jueves"
+      "fecha": "02/01/2027",
+      "bote": 2000000,
+      "diaSemana": "Sábado"
     },
     {
       "juegoId": "LOTO",
@@ -77,7 +77,7 @@
       "estrellas": [],
       "complementario": "22",
       "reintegro": "1",
-      "boteProximo": 27500000,
+      "boteProximo": 30000000,
       "joker": "7811044"
     },
     {
