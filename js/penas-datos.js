@@ -3,48 +3,87 @@
 var PENAS_DATOS = {
   "euromillones": {
     "venta": {
-      "fechas": "Sábado 01 de enero – Miércoles 05 de enero",
+      "fechas": "Viernes 07 de enero – Lunes 11 de enero",
       "nota": ""
     },
     "vigente": {
-      "titulo": "Semana del 25 al 29 de diciembre",
+      "titulo": "Semana del 31 de diciembre al 4 de enero",
       "imagen": "",
       "pdf": "",
       "combinaciones": [
         "M8 04,07,17,19,23,28,37,38 * 1 7",
-        "M7 02,05,06,11,18,20,45 * 1 2"
+        "M6 02,06,29,30,49,50 * 4 6",
+        "M6 07,12,21,23,29,37 * 1 4",
+        "M5+3 23,31,42,45,49 * 1 2 9"
       ],
-      "precio_total": "192,50 €",
-      "participaciones": "77",
+      "precio_total": "177,50 €",
+      "participaciones": "71",
       "sorteos": [
         {
-          "fecha": "Viernes 25 de diciembre",
+          "fecha": "Viernes 31 de diciembre",
           "codigos_millon": [
-            "JLV81852 A 81907, JLV81934 A 81954"
+            "jpn12138a12193, jpn12216a12221, jpn12228a12233, jpn12254a12256"
           ],
-          "premios": "0 €",
+          "premios": "",
           "premio_millon": "Sin premio",
-          "por_participacion": "0 €"
+          "por_participacion": ""
         },
         {
-          "fecha": "Martes 29 de diciembre",
-          "codigos_millon": [
-            "JMJ69317 A 69372, JMJ69395 A 69415"
-          ],
-          "premios": "0 €",
+          "fecha": "Martes 4 de enero",
+          "codigos_millon": [],
+          "premios": "",
           "premio_millon": "Sin premio",
-          "por_participacion": "0 €"
+          "por_participacion": ""
         }
       ],
-      "total_por_participacion": "0 €",
+      "total_por_participacion": "",
       "premio_total": true,
       "combinaciones_web": [
         "M8   04,07,17,19,23,28,37,38   Est: 1-7",
-        "M7   02,05,06,11,18,20,45   Est: 1-2"
-      ],
-      "total_auto": true
+        "M6   02,06,29,30,49,50   Est: 4-6",
+        "M6   07,12,21,23,29,37   Est: 1-4",
+        "M5+3   23,31,42,45,49   Est: 1-2-9"
+      ]
     },
     "anteriores": [
+      {
+        "titulo": "Semana del 25 al 29 de diciembre",
+        "imagen": "",
+        "pdf": "",
+        "combinaciones": [
+          "M8 04,07,17,19,23,28,37,38 * 1 7",
+          "M7 02,05,06,11,18,20,45 * 1 2"
+        ],
+        "precio_total": "192,50 €",
+        "participaciones": "77",
+        "sorteos": [
+          {
+            "fecha": "Viernes 25 de diciembre",
+            "codigos_millon": [
+              "JLV81852 A 81907, JLV81934 A 81954"
+            ],
+            "premios": "0 €",
+            "premio_millon": "Sin premio",
+            "por_participacion": "0 €"
+          },
+          {
+            "fecha": "Martes 29 de diciembre",
+            "codigos_millon": [
+              "JMJ69317 A 69372, JMJ69395 A 69415"
+            ],
+            "premios": "0 €",
+            "premio_millon": "Sin premio",
+            "por_participacion": "0 €"
+          }
+        ],
+        "total_por_participacion": "0 €",
+        "premio_total": true,
+        "combinaciones_web": [
+          "M8   04,07,17,19,23,28,37,38   Est: 1-7",
+          "M7   02,05,06,11,18,20,45   Est: 1-2"
+        ],
+        "total_auto": true
+      },
       {
         "titulo": "Semana del 18 al 22 de diciembre",
         "imagen": "",
