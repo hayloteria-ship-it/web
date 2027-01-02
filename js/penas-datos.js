@@ -3,11 +3,11 @@
 var PENAS_DATOS = {
   "euromillones": {
     "venta": {
-      "fechas": "Viernes 07 de enero – Lunes 11 de enero",
+      "fechas": "Sábado 09 de enero – Martes 12 de enero",
       "nota": ""
     },
     "vigente": {
-      "titulo": "Semana del 31 de diciembre al 4 de enero",
+      "titulo": "Semana del 01 de diciembre al 05 de enero",
       "imagen": "",
       "pdf": "",
       "combinaciones": [
@@ -20,19 +20,17 @@ var PENAS_DATOS = {
       "participaciones": "71",
       "sorteos": [
         {
-          "fecha": "Viernes 31 de diciembre",
+          "fecha": "Viernes 02 de enero",
           "codigos_millon": [
-            "jpn12138a12193, jpn12216a12221, jpn12228a12233, jpn12254a12256"
+            "JPN12138A12193, JPN12216A12221, JPN12228A12233, JPN12254A12256"
           ],
-          "premios": "0 €",
+          "premios": "",
           "premio_millon": "Sin premio",
-          "por_participacion": "0 €"
+          "por_participacion": ""
         },
         {
-          "fecha": "Martes 4 de enero",
-          "codigos_millon": [
-            "JPS06520AJPS06575, JPS06589A06594, JPS06609A06614, JPS066029A06628"
-          ],
+          "fecha": "Martes 05 de enero",
+          "codigos_millon": [],
           "premios": "",
           "premio_millon": "Sin premio",
           "por_participacion": ""
@@ -48,6 +46,47 @@ var PENAS_DATOS = {
       ]
     },
     "anteriores": [
+      {
+        "titulo": "Semana del 31 de diciembre al 4 de enero",
+        "imagen": "",
+        "pdf": "",
+        "combinaciones": [
+          "M8 04,07,17,19,23,28,37,38 * 1 7",
+          "M6 02,06,29,30,49,50 * 4 6",
+          "M6 07,12,21,23,29,37 * 1 4",
+          "M5+3 23,31,42,45,49 * 1 2 9"
+        ],
+        "precio_total": "177,50 €",
+        "participaciones": "71",
+        "sorteos": [
+          {
+            "fecha": "Viernes 31 de diciembre",
+            "codigos_millon": [
+              "jpn12138a12193, jpn12216a12221, jpn12228a12233, jpn12254a12256"
+            ],
+            "premios": "0 €",
+            "premio_millon": "Sin premio",
+            "por_participacion": "0 €"
+          },
+          {
+            "fecha": "Martes 4 de enero",
+            "codigos_millon": [
+              "JPS06520AJPS06575, JPS06589A06594, JPS06609A06614, JPS066029A06628"
+            ],
+            "premios": "",
+            "premio_millon": "Sin premio",
+            "por_participacion": ""
+          }
+        ],
+        "total_por_participacion": "",
+        "premio_total": true,
+        "combinaciones_web": [
+          "M8   04,07,17,19,23,28,37,38   Est: 1-7",
+          "M6   02,06,29,30,49,50   Est: 4-6",
+          "M6   07,12,21,23,29,37   Est: 1-4",
+          "M5+3   23,31,42,45,49   Est: 1-2-9"
+        ]
+      },
       {
         "titulo": "Semana del 25 al 29 de diciembre",
         "imagen": "",
