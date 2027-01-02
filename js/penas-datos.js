@@ -24,13 +24,15 @@ var PENAS_DATOS = {
           "codigos_millon": [
             "JPN12138A12193, JPN12216A12221, JPN12228A12233, JPN12254A12256"
           ],
-          "premios": "",
+          "premios": "0 €",
           "premio_millon": "Sin premio",
-          "por_participacion": ""
+          "por_participacion": "0 €"
         },
         {
           "fecha": "Martes 05 de enero",
-          "codigos_millon": [],
+          "codigos_millon": [
+            "JPS06520A06575, JPS06589A06594, JPS06609A06614, JPS06626A06628"
+          ],
           "premios": "",
           "premio_millon": "Sin premio",
           "por_participacion": ""
