@@ -3,7 +3,7 @@
 var PENAS_DATOS = {
   "euromillones": {
     "venta": {
-      "fechas": "Sábado 09 de enero – Martes 12 de enero",
+      "fechas": "Viernes 08 de enero – Martes 12 de enero",
       "nota": ""
     },
     "vigente": {
@@ -20,7 +20,7 @@ var PENAS_DATOS = {
       "participaciones": "71",
       "sorteos": [
         {
-          "fecha": "Viernes 02 de enero",
+          "fecha": "Viernes 01 de enero",
           "codigos_millon": [
             "JPN12138A12193, JPN12216A12221, JPN12228A12233, JPN12254A12256"
           ],
@@ -46,6 +46,45 @@ var PENAS_DATOS = {
       ]
     },
     "anteriores": [
+      {
+        "titulo": "Semana del 01 de diciembre al 05 de enero",
+        "imagen": "",
+        "pdf": "",
+        "combinaciones": [
+          "M8 04,07,17,19,23,28,37,38 * 1 7",
+          "M6 02,06,29,30,49,50 * 4 6",
+          "M6 07,12,21,23,29,37 * 1 4",
+          "M5+3 23,31,42,45,49 * 1 2 9"
+        ],
+        "precio_total": "177,50 €",
+        "participaciones": "71",
+        "sorteos": [
+          {
+            "fecha": "Viernes 02 de enero",
+            "codigos_millon": [
+              "JPN12138A12193, JPN12216A12221, JPN12228A12233, JPN12254A12256"
+            ],
+            "premios": "",
+            "premio_millon": "Sin premio",
+            "por_participacion": ""
+          },
+          {
+            "fecha": "Martes 05 de enero",
+            "codigos_millon": [],
+            "premios": "",
+            "premio_millon": "Sin premio",
+            "por_participacion": ""
+          }
+        ],
+        "total_por_participacion": "",
+        "premio_total": true,
+        "combinaciones_web": [
+          "M8   04,07,17,19,23,28,37,38   Est: 1-7",
+          "M6   02,06,29,30,49,50   Est: 4-6",
+          "M6   07,12,21,23,29,37   Est: 1-4",
+          "M5+3   23,31,42,45,49   Est: 1-2-9"
+        ]
+      },
       {
         "titulo": "Semana del 31 de diciembre al 4 de enero",
         "imagen": "",
